@@ -1,0 +1,428 @@
+isco,name_en,klasse,mittel,streuung
+1111,Legislators,0,0.31,0.04
+1112,Senior Government Officials,1,0.38,0.08
+1113,Traditional Chiefs and Heads of Villages,0,0.23,0.1
+1114,Senior Officials of Special-interest Organizations,1,0.37,0.06
+1120,Managing Directors and Chief Executives,1,0.38,0.06
+1211,Finance Managers,1,0.37,0.04
+1212,Human Resource Managers,1,0.36,0.05
+1213,Policy and Planning Managers,0,0.36,0.04
+1219,Business Services and Administration Managers Not Elsewhere Classified,3,0.42,0.1
+1221,Sales and Marketing Managers,3,0.41,0.09
+1222,Advertising and Public Relations Managers,1,0.39,0.05
+1223,Research and Development Managers,1,0.4,0.06
+1311,Agricultural and Forestry Production Managers,1,0.27,0.13
+1312,Aquaculture and Fisheries Production Managers,0,0.22,0.08
+1321,Manufacturing Managers,1,0.38,0.11
+1322,Mining Managers,1,0.35,0.11
+1323,Construction Managers,1,0.34,0.06
+1324,"Supply, Distribution and Related Managers",1,0.38,0.05
+1330,Information and Communications Technology Service Managers,3,0.44,0.07
+1341,Child Care Service Managers,1,0.3,0.15
+1342,Health Service Managers,1,0.36,0.05
+1343,Aged Care Service Managers,1,0.34,0.09
+1344,Social Welfare Managers,1,0.37,0.07
+1345,Education Managers,1,0.36,0.1
+1346,Financial and Insurance Services Branch managers,3,0.47,0.12
+1349,Professional Services Managers Not Elsewhere Classified,1,0.38,0.07
+1411,Hotel Managers,2,0.37,0.13
+1412,Restaurant Managers,1,0.36,0.12
+1420,Retail and Wholesale Trade Managers,3,0.44,0.15
+1431,"Sports, Recreation and Cultural Centre Managers",1,0.32,0.1
+2111,Physicists and Astronomers,2,0.38,0.14
+2112,Meteorologists,4,0.54,0.13
+2113,Chemists,1,0.39,0.1
+2114,Geologists and geophysicists,1,0.36,0.1
+2120,"Mathematicians, Actuaries and Statisticians",4,0.56,0.09
+2131,"Biologists, Botanists, Zoologists and Related Professionals",3,0.4,0.1
+2132,"Farming, Forestry and Fisheries Advisers",0,0.29,0.1
+2133,Environmental Protection Professionals,1,0.38,0.04
+2141,Industrial and Production Engineers,1,0.37,0.07
+2142,Civil Engineers,0,0.3,0.06
+2143,Environmental Engineers,1,0.38,0.07
+2144,Mechanical Engineers,0,0.32,0.07
+2145,Chemical Engineers,1,0.35,0.12
+2146,"Mining Engineers, Metallurgists and Related Professionals",0,0.29,0.05
+2149,Engineering Professionals Not Elsewhere Classified,0,0.3,0.08
+2151,Electrical Engineers,0,0.31,0.08
+2152,Electronics Engineers,3,0.42,0.13
+2153,Telecommunications Engineers,3,0.48,0.12
+2161,Building Architects,1,0.37,0.08
+2162,Landscape Architects,1,0.37,0.08
+2163,Product and Garment Designers,1,0.35,0.09
+2164,Town and Traffic Planners,1,0.41,0.06
+2165,Cartographers and Surveyors,3,0.44,0.12
+2166,Graphic and Multimedia Designers,3,0.49,0.09
+2211,Generalist Medical Practitioners,0,0.29,0.1
+2212,Specialist Medical Practitioners,0,0.27,0.12
+2221,Nursing Professionals,0,0.25,0.13
+2222,Midwifery Professionals,1,0.3,0.15
+2230,Traditional and Complementary Medicine Professionals,1,0.32,0.11
+2240,Paramedical Practitioners,0,0.23,0.13
+2250,Veterinarians,0,0.14,0.05
+2261,Dentists,0,0.15,0.06
+2262,Pharmacists,1,0.33,0.09
+2263,Environmental and Occupational Health and Hygiene Professionals,0,0.28,0.05
+2264,Physiotherapists,1,0.28,0.14
+2265,Dieticians and Nutritionists,1,0.41,0.07
+2266,Audiologists and Speech Therapists,0,0.24,0.04
+2267,Optometrists and Ophthalmic Opticians,0,0.24,0.07
+2269,Health Professionals Not Elsewhere Classified,0,0.2,0.08
+2310,University and Higher Education Teachers,1,0.37,0.12
+2320,Vocational Education Teachers,1,0.35,0.12
+2330,Secondary Education Teachers,0,0.3,0.07
+2341,Primary School Teachers,0,0.26,0.09
+2342,Early Childhood Educators,0,0.21,0.05
+2351,Education Methods Specialists,2,0.39,0.11
+2352,Special Needs Teachers,0,0.28,0.1
+2353,Other Language Teachers,1,0.34,0.11
+2354,Other Music Teachers,1,0.35,0.09
+2355,Other Arts Teachers,1,0.35,0.1
+2356,Information Technology Trainers,3,0.47,0.1
+2359,Teaching Professionals Not Elsewhere Classified,1,0.33,0.1
+2411,Accountants,4,0.51,0.08
+2412,Financial and Investment Advisers,4,0.57,0.11
+2413,Financial Analysts,5,0.62,0.06
+2421,Management and Organization Analysts,3,0.46,0.1
+2422,Policy Administration Professionals,1,0.42,0.06
+2423,Personnel and Careers Professionals,3,0.45,0.07
+2424,Training and Staff Development Professionals,3,0.41,0.09
+2431,Advertising and Marketing Professionals,4,0.55,0.09
+2432,Public Relations Professionals,3,0.43,0.09
+2433,Technical and Medical Sales Professionals (excluding ICT),4,0.5,0.1
+2434,Information and Communications Technology Sales Professionals,4,0.51,0.09
+2511,Systems Analysts,3,0.49,0.05
+2512,Software Developers,4,0.53,0.07
+2513,Web and Multimedia Developers,5,0.6,0.08
+2514,Applications Programmers,4,0.57,0.08
+2519,Software and Applications Developers and Analysts Not Elsewhere Classified,4,0.55,0.16
+2521,Database Designers and Administrators,4,0.57,0.08
+2522,Systems Aministrators,4,0.57,0.05
+2523,Computer Network Professionals,4,0.52,0.06
+2529,Database and Network Professionals Not Elsewhere Classified,3,0.49,0.06
+2611,Lawyers,1,0.36,0.09
+2612,Judges,0,0.31,0.08
+2619,Legal Professionals Not Elsewhere Classified,1,0.37,0.09
+2621,Archivists and Curators,3,0.47,0.11
+2622,Librarians and Related Information Professionals,4,0.55,0.04
+2631,Economists,4,0.55,0.08
+2632,"Sociologists, Anthropologists and Related Professionals",3,0.48,0.12
+2633,"Philosophers, Historians and Political Scientists",3,0.47,0.06
+2634,Psychologists,2,0.39,0.14
+2635,Social Work and Counselling Professionals,0,0.28,0.1
+2636,Religious Professionals,0,0.17,0.12
+2641,Authors and Related Writers,4,0.55,0.09
+2642,Journalists,4,0.54,0.1
+2643,"Translators, Interpreters and Other Linguists",4,0.59,0.11
+2651,Visual Artists,0,0.21,0.04
+2652,"Musicians, Singers and Composers",0,0.28,0.09
+2653,Dancers and Choreographers,0,0.19,0.1
+2654,"Film, Stage and Related Directors and Producers",1,0.37,0.07
+2655,Actors,1,0.31,0.15
+2656,"Announcers on Radio, Television and Other Media",3,0.47,0.12
+2659,Creative and Performing Artists Not Elsewhere Classified,0,0.13,0.06
+3111,Chemical and Physical Science Technicians,0,0.26,0.09
+3112,Civil Engineering Technicians,0,0.28,0.07
+3113,Electrical Engineering Technicians,0,0.27,0.05
+3114,Electronics Engineering Technicians,1,0.38,0.11
+3115,Mechanical Engineering Technicians,0,0.26,0.08
+3116,Chemical Engineering Technicians,0,0.32,0.02
+3117,Mining and metallurgical technicians,0,0.28,0.06
+3118,Draughtspersons,1,0.35,0.11
+3119,Physical and Engineering Science Technicians Not Elsewhere Classified,0,0.26,0.05
+3121,Mining Supervisors,0,0.29,0.08
+3122,Manufacturing Supervisors,1,0.35,0.13
+3123,Construction Supervisors,0,0.28,0.06
+3131,Power Production Plant Operators,0,0.28,0.11
+3132,Incinerator and Water Treatment Plant Operators,0,0.27,0.09
+3133,Chemical Processing Plant Controllers,0,0.29,0.1
+3134,Petroleum and Natural Gas Refining Plant Operators,0,0.29,0.11
+3135,Metal Production Process Controllers,1,0.31,0.13
+3141,Life Science Technicians (excluding Medical),2,0.38,0.18
+3142,Agricultural Technicians,0,0.26,0.09
+3143,Forestry Technicians,0,0.21,0.07
+3151,Ships' Engineers,0,0.23,0.05
+3152,Ships' Deck Officers and Pilots,0,0.29,0.11
+3153,Aircraft Pilots and Related Associate Professionals,0,0.27,0.05
+3154,Air Traffic Controllers,1,0.31,0.09
+3155,Air Traffic Safety Electronics Technicians,1,0.34,0.1
+3211,Medical Imaging and Therapeutic Equipment Technicians,0,0.22,0.03
+3212,Medical and Pathology Laboratory Technicians,1,0.31,0.16
+3213,Pharmaceutical Technicians and Assistants,1,0.3,0.12
+3214,Medical and Dental Prosthetic Technicians,0,0.18,0.05
+3221,Nursing Associate Professionals,1,0.22,0.21
+3222,Midwifery Associate Professionals,0,0.2,0.07
+3230,Traditional and Complementary Medicine Associate Professionals,0,0.19,0.11
+3240,Veterinary Technicians and Assistants,0,0.14,0.02
+3251,Dental Assistants and Therapists,0,0.16,0.1
+3252,Medical Records and Health Information Technicians,4,0.52,0.1
+3253,Community Health Workers,0,0.22,0.08
+3254,Dispensing Opticians,0,0.24,0.07
+3255,Physiotherapy Technicians and Assistants,0,0.17,0.07
+3256,Medical Assistants,2,0.35,0.23
+3257,Environmental and Occupational Health Inspectors and Associates,0,0.24,0.04
+3258,Ambulance Workers,0,0.22,0.17
+3259,Health Associate Professionals Not Elsewhere Classified,1,0.3,0.15
+3311,Securities and Finance Dealers and Brokers,5,0.63,0.04
+3312,Credit and Loans Officers,5,0.6,0.04
+3313,Accounting Associate Professionals,3,0.49,0.13
+3314,"Statistical, Mathematical and Related Associate Professionals",4,0.57,0.1
+3315,Valuers and Loss Assessors,3,0.45,0.19
+3321,Insurance Representatives,4,0.53,0.12
+3322,Commercial Sales Representatives,3,0.49,0.08
+3323,Buyers,1,0.39,0.08
+3324,Trade Brokers,3,0.44,0.1
+3331,Clearing and Forwarding Aents,4,0.57,0.09
+3332,Conference and Event Planners,3,0.48,0.14
+3333,Employment agents and contractors,1,0.39,0.09
+3334,Real Estate Agents and Property Managers,1,0.35,0.09
+3339,Business Services Agents Not Elsewhere Classified,3,0.44,0.12
+3341,Office Supervisors,3,0.43,0.11
+3342,Legal Secretaries,4,0.55,0.13
+3343,Administrative and Executive Secretaries,4,0.54,0.14
+3344,Medical Secretaries,4,0.53,0.11
+3351,Customs and Border Inspectors,1,0.32,0.14
+3352,Government Tax and Excise Officials,3,0.49,0.12
+3353,Government Social Benefits Officials,3,0.45,0.07
+3354,Government Licensing Officials,3,0.43,0.07
+3355,Police Inspectors and Detectives,0,0.23,0.07
+3359,Government Regulatory AssociatePprofessionals Not Elsewhere Classified,1,0.36,0.1
+3411,Legal and Related Associate Professionals,2,0.39,0.14
+3412,Social Work Associate Professionals,1,0.33,0.13
+3413,Religious Associate Professionals,0,0.12,0.07
+3421,Athletes and Sports Players,0,0.23,0.11
+3422,"Sports Coaches, Instructors and Officials",1,0.37,0.12
+3423,Fitness and Recreation Instructors and Programme Leaders,0,0.25,0.07
+3431,Photographers,2,0.39,0.12
+3432,Interior Designers and Decorators,1,0.37,0.08
+3433,"Gallery, Museum and Library Technicians",2,0.37,0.2
+3434,Chefs,0,0.25,0.06
+3511,Information and Communications Technology Operations Technicians,3,0.43,0.13
+3512,Information and Communications Technology User Support Technicians,3,0.47,0.19
+3513,Computer Network and Systems Technicians,3,0.43,0.08
+3514,Web Technicians,4,0.53,0.12
+3521,Broadcasting and Audio-visual Technicians,1,0.35,0.11
+3522,Telecommunications Engineering Technicians,1,0.45,0.04
+4110,General Office Clerks,5,0.6,0.1
+4120,Secretaries (general),4,0.58,0.1
+4131,Typists and Word Processing Operators,5,0.65,0.05
+4132,Data Entry Clerks,5,0.7,0.03
+4211,Bank Tellers and Related Clerks,4,0.58,0.09
+4212,"Bookmakers, Croupiers and Related Gaming Workers",3,0.45,0.19
+4213,Pawnbrokers and Money-lenders,3,0.48,0.06
+4214,Debt Collectors and Related Workers,3,0.43,0.07
+4221,Travel Consultants and Clerks,4,0.56,0.07
+4222,Contact Centre Information Clerks,4,0.58,0.06
+4223,Telephone Switchboard Operators,4,0.54,0.15
+4224,Hotel Receptionists,4,0.51,0.07
+4225,Inquiry Clerks,4,0.57,0.09
+4226,Receptionists (general),4,0.57,0.17
+4227,Survey and Market Research Interviewers,4,0.55,0.16
+4229,Client Information Workers Not Elsewhere Classified,3,0.42,0.13
+4311,Accounting and Bookkeeping Clerks,5,0.64,0.07
+4312,"Statistical, Finance and Insurance Clerks",5,0.64,0.02
+4313,Payroll Clerks,5,0.61,0.08
+4321,Stock Clerks,1,0.37,0.06
+4322,Production Clerks,3,0.44,0.06
+4323,Transport Clerks,4,0.5,0.1
+4411,Library Clerks,3,0.46,0.18
+4412,Mail Carriers and Sorting Clerks,3,0.41,0.15
+4413,"Coding, Proofreading and Related Clerks",4,0.51,0.2
+4414,Scribes and Related Workers,4,0.58,0.08
+4415,Filing and Copying Clerks,2,0.37,0.17
+4416,Personnel Clerks,5,0.6,0.09
+4419,Clerical Support Workers Not Elsewhere Classified,5,0.63,0.03
+5111,Travel Attendants and Travel Stewards,0,0.22,0.1
+5112,Transport Conductors,1,0.25,0.17
+5113,Travel Guides,1,0.32,0.11
+5120,Cooks,0,0.18,0.06
+5131,Waiters,1,0.28,0.16
+5132,Bartenders,0,0.26,0.12
+5141,Hairdressers,0,0.17,0.18
+5142,Beauticians and Related Workers,0,0.18,0.19
+5151,"Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishments",0,0.22,0.1
+5152,Domestic Housekeepers,0,0.2,0.1
+5153,Building Caretakers,1,0.27,0.16
+5161,"Astrologers, Fortune-tellers and Related Workers",1,0.3,0.16
+5162,Companions and Valets,0,0.22,0.05
+5163,Undertakers and Embalmers,0,0.17,0.17
+5164,Pet Groomers and Animal Care Workers,0,0.14,0.06
+5165,Driving Instructors,0,0.2,0.03
+5169,Personal Services Workers Not Elsewhere Classified,0,0.21,0.07
+5211,Stall and Market Salespersons,2,0.35,0.17
+5212,Street Food Salespersons,0,0.22,0.11
+5221,Shopkeepers,3,0.43,0.1
+5222,Shop Supervisors,1,0.36,0.12
+5223,Shop Sales Assistants,2,0.38,0.16
+5230,Cashiers and Ticket Clerks,2,0.39,0.14
+5241,Fashion and Other Models,0,0.25,0.06
+5242,Sales Demonstrators,3,0.42,0.11
+5243,Door-to-door Salespersons,3,0.46,0.18
+5244,Contact Centre Salespersons,5,0.61,0.1
+5245,Service Station Attendants,1,0.24,0.16
+5246,Food Service Counter Attendants,0,0.24,0.13
+5311,Child Care Workers,0,0.19,0.09
+5312,Teachers' Aides,0,0.24,0.14
+5321,Health Care Assistants,0,0.14,0.06
+5322,Home-based Personal Care Workers,1,0.25,0.18
+5329,Personal Care Workers in Health Services Not Elsewhere Classified,0,0.15,0.03
+5411,Fire Fighters,0,0.18,0.1
+5412,Police Officers,0,0.14,0.03
+5413,Prison Guards,0,0.14,0.04
+5414,Security Guards,0,0.2,0.09
+5419,Protective Services Workers Not Elsewhere Classified,0,0.2,0.05
+6111,Field Crop and Vegetable Growers,0,0.18,0.12
+6112,Tree and Shrub Crop Growers,0,0.17,0.11
+6113,"Gardeners, Horticultural and Nursery Growers",0,0.18,0.11
+6114,Mixed Crop Growers,0,0.17,0.12
+6121,Livestock and Dairy Producers,0,0.17,0.1
+6122,Poultry Producers,0,0.19,0.1
+6123,Apiarists and Sericulturists,0,0.22,0.11
+6129,Animal Producers Not Elsewhere Classified,0,0.2,0.14
+6130,Mixed Crop and Animal Producers,0,0.19,0.11
+6210,Forestry and Related Workers,0,0.12,0.05
+6221,Aquaculture Workers,0,0.22,0.15
+6222,Inland and Coastal Waters Fishery Workers,0,0.17,0.1
+6223,Deep-sea Fishery Workers,0,0.18,0.07
+6224,Hunters and Trappers,0,0.09,0.03
+6310,Subsistence Crop Farmers,0,0.13,0.05
+6320,Subsistence Livestock Farmers,0,0.13,0.04
+6330,Subsistence Mixed Crop and Livestock Farmers,0,0.12,0.05
+6340,"Subsistence Fishers, Hunters, Trappers and Gatherers",0,0.12,0.05
+7111,House Builders,0,0.14,0.07
+7112,Bricklayers and Related Workers,0,0.09,0.01
+7113,"Stonemasons, Stone Cutters, Splitters and Carvers",0,0.11,0.02
+7114,"Concrete Placers, Concrete Finishers and Related Workers",0,0.1,0.03
+7115,Carpenters and Joiners,0,0.13,0.02
+7119,Building Frame and Related Trades Workers Not Elsewhere Classified,0,0.09,0.01
+7121,Roofers,0,0.13,0.08
+7122,Floor Layers and Tile Setters,0,0.1,0.02
+7123,Plasterers,0,0.11,0.01
+7124,Insulation Workers,0,0.13,0.02
+7125,Glaziers,0,0.14,0.0
+7126,Plumbers and Pipe Fitters,0,0.18,0.1
+7127,Air Conditioning and Refrigeration Mechanics,0,0.21,0.11
+7131,Painters and Related Workers,0,0.13,0.04
+7132,Spray Painters and Varnishers,0,0.12,0.0
+7133,Building Structure Cleaners,0,0.09,0.01
+7211,Metal Moulders and Coremakers,0,0.13,0.01
+7212,Welders and Flame Cutters,0,0.13,0.05
+7213,Sheet Metal Workers,0,0.21,0.09
+7214,Structural Metal Preparers and Erectors,0,0.11,0.02
+7215,Riggers and Cable Splicers,0,0.13,0.03
+7221,"Blacksmiths, Hammersmiths and Forging Press Workers",0,0.17,0.05
+7222,Toolmakers and Related Workers,0,0.2,0.1
+7223,Metal Working Machine Tool Setters and Operators,0,0.18,0.05
+7224,"Metal Polishers, Wheel Grinders and Tool Sharpeners",0,0.17,0.05
+7231,Motor Vehicle Mechanics and Repairers,0,0.18,0.04
+7232,Aircraft Engine Mechanics and Repairers,0,0.19,0.07
+7233,Agricultural and Industrial Machinery Mechanics and Repairers,0,0.17,0.04
+7234,Bicycle and Related Repairers,0,0.13,0.02
+7311,Precision-instrument Makers and Repairers,0,0.21,0.08
+7312,Musical Instrument Makers and Tuners,0,0.14,0.02
+7313,Jewellery and Precious Metal Workers,0,0.18,0.05
+7314,Potters and Related Workers,0,0.18,0.07
+7315,"Glass Makers, Cutters, Grinders and Finishers",0,0.19,0.06
+7316,"Sign Writers, Decorative Painters, Engravers and Etchers",0,0.18,0.08
+7317,"Handicraft Workers in Wood, Basketry and Related Materials",0,0.14,0.01
+7318,"Handicraft Workers in Textile, Leather and Related Materials",0,0.13,0.03
+7321,Pre-press Technicians,2,0.38,0.22
+7322,Printers,0,0.25,0.11
+7323,Print Finishing and Binding Workers,0,0.22,0.09
+7411,Building and Related Electricians,0,0.19,0.06
+7412,Electrical Mechanics and Fitters,0,0.17,0.05
+7413,Electrical Line Installers and Repairers,0,0.15,0.08
+7421,Electronics Mechanics and Servicers,0,0.25,0.13
+7422,Information and Communications Technology Installers and Servicers,0,0.24,0.14
+7511,"Butchers, Fishmongers and Related Food Preparers",0,0.13,0.03
+7512,"Bakers, Pastry-cooks and Confectionery Makers",0,0.17,0.08
+7513,Dairy Products Makers,0,0.22,0.17
+7514,"Fruit, Vegetable and Related Preservers",0,0.15,0.04
+7515,Food and Beverage Tasters and Graders,1,0.31,0.16
+7516,Tobacco Preparers and Tobacco Products Makers,0,0.14,0.06
+7521,Wood Treaters,0,0.22,0.15
+7522,Cabinet-makers and Related Workers,0,0.16,0.06
+7523,Woodworking Machine Tool Setters and Operators,0,0.22,0.16
+7531,"Tailors, Dressmakers, Furriers and Hatters",0,0.15,0.05
+7532,Garment and Related Patternmakers and Cutters,0,0.17,0.04
+7533,"Sewing, Embroidery and Related Workers",0,0.12,0.02
+7534,Upholsterers and Related Workers,0,0.18,0.09
+7535,"Pelt Dressers, Tanners and Fellmongers",0,0.11,0.03
+7536,Shoemakers and Related Workers,0,0.17,0.06
+7541,Underwater Divers,0,0.16,0.09
+7542,Shotfirers and Blasters,0,0.12,0.05
+7543,Product Graders and Testers (except Foods and Beverages),1,0.31,0.11
+7544,Fumigators and Other Pest and Weed Controllers,0,0.13,0.04
+7549,Craft and Related Workers not Elsewhere Classified,0,0.14,0.01
+8111,Miners and Quarriers,0,0.17,0.11
+8112,Mineral and Stone Processing Plant Operators,0,0.21,0.1
+8113,Well Drillers and Borers and Related Workers,0,0.19,0.12
+8114,"Cement, Stone and Other Mineral Products Machine Operators",0,0.23,0.11
+8121,Metal Processing Plant Operators,0,0.26,0.1
+8122,"Metal Finishing, Plating and Coating Machine Operators",0,0.2,0.04
+8131,Chemical Products Plant and Machine Operators,0,0.24,0.07
+8132,Photographic Products Machine Operators,0,0.27,0.06
+8141,Rubber Products Machine Operators,0,0.18,0.05
+8142,Plastic Products Machine Operators,0,0.17,0.05
+8143,Paper Products Machine Operators,0,0.18,0.02
+8151,"Fibre Preparing, Spinning and Winding Machine Operators",0,0.15,0.02
+8152,Weaving and Knitting Machine Operators,0,0.16,0.03
+8153,Sewing Machine Operators,0,0.15,0.03
+8154,"Bleaching, Dyeing and Fabric Cleaning Machine Operators",0,0.21,0.15
+8155,Fur and Leather Preparing Machine Operators,0,0.15,0.02
+8156,Shoemaking and Related Machine Operators,0,0.16,0.02
+8157,Laundry Machine Operators,0,0.16,0.03
+8159,"Textile, Fur and Leather Products Machine Operators Not Elsewhere Classified",0,0.16,0.01
+8160,Food and Related Products Machine Operators,0,0.15,0.03
+8171,Pulp and Papermaking Plant Operators,1,0.28,0.14
+8172,Wood Processing Plant Operators,0,0.14,0.05
+8181,Glass and Ceramics Plant Operators,0,0.17,0.06
+8182,Steam Engine and Boiler Operators,0,0.2,0.04
+8183,"Packing, Bottling and Labelling Machine Operators",0,0.22,0.01
+8211,Mechanical Machinery Assemblers,1,0.27,0.17
+8212,Electrical and Electronic Equipment Assemblers,1,0.28,0.19
+8219,Assemblers Not Elsewhere Classified,1,0.32,0.17
+8311,Locomotive Engine Drivers,0,0.2,0.08
+8312,"Railway Brake, Signal and Switch Operators",0,0.17,0.04
+8321,Motorcycle Drivers,1,0.25,0.17
+8322,"Car, Taxi and Van Drivers",2,0.28,0.23
+8331,Bus and Tram Drivers,0,0.18,0.06
+8332,Heavy Truck and Lorry Drivers,1,0.24,0.22
+8341,Mobile Farm and Forestry Plant Operators,0,0.12,0.03
+8342,Earthmoving and Related Plant Operators,0,0.13,0.02
+8343,"Crane, hoist and related plant operators",0,0.18,0.03
+8344,Lifting Truck Operators,0,0.2,0.1
+8350,Ships' Deck Crews and Related Workers,0,0.14,0.02
+9111,Domestic Cleaners and Helpers,0,0.14,0.08
+9112,"Cleaners and Helpers in Offices, Hotels and Other Establishments",0,0.12,0.02
+9121,Hand Launderers and Pressers,0,0.14,0.03
+9122,Vehicle Cleaners,0,0.09,0.01
+9123,Window Cleaners,0,0.11,0.03
+9129,Other Cleaning Workers,0,0.1,0.01
+9211,Crop Farm Labourers,0,0.09,0.02
+9212,Livestock Farm Labourers,0,0.12,0.03
+9213,Mixed Crop and Livestock Farm Labourers,0,0.11,0.03
+9214,Garden and Horticultural Labourers,0,0.12,0.02
+9215,Forestry Labourers,0,0.09,0.02
+9216,Fishery and Aquaculture Labourers,0,0.11,0.03
+9311,Mining and Quarrying Labourers,0,0.11,0.02
+9312,Civil Engineering Labourers,0,0.09,0.02
+9313,Building Construction Labourers,0,0.09,0.02
+9321,Hand Packers,0,0.2,0.05
+9329,Manufacturing Labourers Not Elsewhere Classified,0,0.12,0.02
+9331,Hand and Pedal Vehicle Drivers,0,0.21,0.08
+9332,Drivers of Animal-drawn Vehicles and Machinery,0,0.13,0.08
+9333,Freight Handlers,0,0.14,0.03
+9334,Shelf Fillers,0,0.2,0.1
+9411,Fast Food Preparers,0,0.18,0.05
+9412,Kitchen Helpers,0,0.13,0.02
+9510,Street and Related Service Workers,0,0.18,0.09
+9520,Street Vendors (excluding Food),0,0.2,0.1
+9611,Garbage and Recycling Collectors,0,0.09,0.02
+9612,Refuse Sorters,0,0.18,0.11
+9613,Sweepers and Related Labourers,0,0.09,0.03
+9621,"Messengers, Package Deliverers and Luggage Porters",2,0.37,0.19
+9622,Odd Job Persons,0,0.11,0.03
+9623,Meter Readers and Vending-machine Collectors,2,0.38,0.21
+9624,Water and Firewood Collectors,0,0.09,0.03
+9629,Elementary Workers Not Elsewhere Classified,1,0.29,0.14

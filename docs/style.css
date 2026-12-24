@@ -1,0 +1,705 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f2f2f7;
+  --karte: #fff;
+  --text: #000;
+  --grau: #636366;
+  --linie: #d1d1d6;
+  --blau: #0066cc;
+  --rot: #c5221f;
+  --feld: #e5e5ea;
+  --aktiv: #fff;
+  --neutral: #8e8e93;
+  --s0: #dbe9f8;
+  --s1: #aacdf0;
+  --s2: #6fa9e2;
+  --s3: #2f7dcb;
+  --s4: #0a4a8f;
+  --rand: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000;
+    --karte: #1c1c1e;
+    --text: #fff;
+    --grau: #aeaeb2;
+    --linie: #38383a;
+    --blau: #409cff;
+    --rot: #ff6961;
+    --feld: #2c2c2e;
+    --aktiv: #636366;
+    --neutral: #8e8e93;
+    --s0: #1f3550;
+    --s1: #275284;
+    --s2: #3274bd;
+    --s3: #5ea2ea;
+    --s4: #b5d7fb;
+    --rand: #1c1c1e;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    17px/1.4 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+h1 {
+  font-size: clamp(26px, 7.4vw, 38px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  overflow-wrap: break-word;
+  margin: 0 0 8px;
+  text-wrap: balance;
+}
+h2 {
+  font-size: 20px;
+  line-height: 1.25;
+  margin: 0 0 8px;
+  text-wrap: balance;
+}
+h3 {
+  font-size: 17px;
+  margin: 20px 0 4px;
+}
+p {
+  margin: 0 0 8px;
+}
+header p,
+.hinweis,
+.leise {
+  color: var(--grau);
+}
+.hinweis {
+  font-size: 14px;
+}
+a {
+  color: var(--blau);
+}
+[hidden] {
+  display: none !important;
+}
+.karte,
+details {
+  background: var(--karte);
+  border-radius: 16px;
+}
+.karte {
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.karte > :last-child {
+  margin-bottom: 0;
+}
+.warnung {
+  color: var(--rot);
+  font-weight: 600;
+}
+:focus-visible {
+  outline: 3px solid var(--blau);
+  outline-offset: 2px;
+}
+
+/* Eingabe */
+form {
+  margin: 20px 0 16px;
+}
+.suche {
+  position: relative;
+}
+.suche label,
+legend {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  padding: 0;
+}
+#beruf {
+  width: 100%;
+  min-height: 52px;
+  padding: 10px 16px;
+  font: inherit;
+  font-size: 19px;
+  color: var(--text);
+  background: var(--karte);
+  border: 1px solid var(--neutral);
+  border-radius: 14px;
+}
+#beruf::placeholder {
+  color: var(--grau);
+  opacity: 1;
+}
+#suche-status {
+  margin: 6px 4px 0;
+}
+#suche-status:empty {
+  display: none;
+}
+#treffer {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  top: 86px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  max-height: 340px;
+  overflow: auto;
+  background: var(--karte);
+  border: 1px solid var(--linie);
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgb(0 0 0/0.18);
+}
+#treffer li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 12px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+#treffer small {
+  color: var(--grau);
+  font-size: 14px;
+}
+#treffer li:hover,
+#treffer [aria-selected="true"] {
+  background: var(--feld);
+}
+#treffer [aria-selected="true"] {
+  outline: 2px solid var(--blau);
+  outline-offset: -2px;
+}
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.segment {
+  display: flex;
+  background: var(--feld);
+  border-radius: 12px;
+  padding: 3px;
+}
+.segment label {
+  flex: 1;
+  position: relative;
+}
+.segment input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+.segment span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border-radius: 10px;
+}
+.segment input:checked + span {
+  background: var(--aktiv);
+  font-weight: 600;
+}
+.segment input:focus-visible + span {
+  outline: 3px solid var(--blau);
+  outline-offset: 1px;
+}
+
+.spalten {
+  display: grid;
+  gap: 0 16px;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+@media (min-width: 800px) {
+  .spalten {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* Ergebnis */
+.haupt {
+  text-align: center;
+  padding: 24px 16px;
+}
+.haupt h2 {
+  margin: 0;
+}
+.haupt p {
+  text-wrap: balance;
+}
+.gross {
+  font-size: 76px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.gross.lang {
+  font-size: 52px;
+}
+.urteil {
+  font-weight: 600;
+  margin-top: 12px;
+}
+.urteil.leise {
+  font-weight: 400;
+}
+.balken {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+}
+.balken li > * {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 12px;
+  width: 100%;
+  padding: 7px 0;
+}
+.balken button {
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 8px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.balken button .name {
+  color: var(--blau);
+}
+.balken button:hover .name {
+  text-decoration: underline;
+}
+.balken strong {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+.eigen .name,
+.eigen strong {
+  font-weight: 700;
+}
+.spur {
+  grid-column: 1/-1;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--feld);
+  overflow: hidden;
+}
+.spur span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--f);
+}
+
+/* Karte */
+#landkarte {
+  display: block;
+  width: 100%;
+  max-height: 440px;
+  margin: 4px 0 12px;
+}
+#landkarte path {
+  stroke: var(--rand);
+  stroke-width: 1.5;
+}
+#landkarte [data-id] {
+  cursor: pointer;
+}
+#landkarte .umriss {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+#landkarte .leer {
+  fill: var(--feld);
+}
+.s0 {
+  fill: var(--s0);
+  --f: var(--s0);
+}
+.s1 {
+  fill: var(--s1);
+  --f: var(--s1);
+}
+.s2 {
+  fill: var(--s2);
+  --f: var(--s2);
+}
+.s3 {
+  fill: var(--s3);
+  --f: var(--s3);
+}
+.s4 {
+  fill: var(--s4);
+  --f: var(--s4);
+}
+.legende {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  color: var(--grau);
+}
+.legende li::before {
+  content: "";
+  display: block;
+  height: 10px;
+  margin-bottom: 4px;
+  background: var(--f);
+}
+
+/* Beispiele */
+.beispiele {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.beispiele a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: var(--karte);
+  border-radius: 22px;
+  text-decoration: none;
+  font-size: 15px;
+}
+.beispiele a:hover {
+  text-decoration: underline;
+}
+
+/* Stufen */
+.stufen {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  list-style: none;
+  max-width: 420px;
+  margin: 20px auto 0;
+  padding: 0;
+}
+.stufen li {
+  position: relative;
+  height: 12px;
+  background: var(--f);
+}
+.stufen li:first-child {
+  border-radius: 6px 0 0 6px;
+}
+.stufen li:last-child {
+  border-radius: 0 6px 6px 0;
+}
+.stufen .hier::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  translate: -50% -50%;
+  background: var(--f);
+  border: 4px solid var(--karte);
+  box-shadow: 0 0 0 2px var(--text);
+}
+.nurvorlesen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+#titel:focus {
+  outline: none;
+}
+#ergebnis {
+  scroll-margin-top: 12px;
+}
+
+/* Aufgaben */
+.aufgaben {
+  margin: 16px 0 0;
+}
+.aufgaben legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.aufgaben legend::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: var(--f);
+}
+.viel {
+  --f: var(--s4);
+}
+.etwas {
+  --f: var(--s2);
+}
+.kaum {
+  --f: var(--s0);
+}
+.aufgaben label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 0;
+  cursor: pointer;
+}
+.aufgaben input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--blau);
+}
+.aufgaben input:not(:checked) + span {
+  color: var(--grau);
+  text-decoration: line-through;
+}
+.knopf {
+  font: inherit;
+  color: var(--text);
+  background: var(--feld);
+  border: 0;
+  border-radius: 12px;
+  min-height: 44px;
+  padding: 8px 16px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+.wahl label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 12px 0 6px;
+}
+select {
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 12px;
+  font: inherit;
+  color: var(--text);
+  background: var(--karte);
+  border: 1px solid var(--neutral);
+  border-radius: 12px;
+}
+
+.tipps,
+.studien,
+.berufsliste {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+}
+.tipps li,
+.studien li {
+  margin-bottom: 14px;
+}
+.tipps strong,
+.studien strong,
+.studien .quelle {
+  display: block;
+}
+.studien .quelle {
+  font-size: 14px;
+  padding: 4px 0;
+}
+.berufsliste li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--linie);
+}
+.berufsliste a {
+  display: block;
+  font-weight: 600;
+  padding: 4px 0;
+}
+.berufsliste .leise {
+  font-size: 14px;
+  color: var(--grau);
+}
+
+/* Verlauf */
+.mittel {
+  font-size: 34px;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.trend {
+  margin: 0;
+}
+.trend svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.trend polyline {
+  fill: none;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.trend circle {
+  stroke: var(--karte);
+  stroke-width: 2;
+}
+.trend polyline.eigene {
+  stroke: var(--blau);
+}
+.trend circle.eigene {
+  fill: var(--blau);
+}
+.trend polyline.alle {
+  stroke: var(--neutral);
+}
+.trend circle.alle {
+  fill: var(--neutral);
+}
+.trend .gitter {
+  stroke: var(--linie);
+  stroke-width: 0.5;
+}
+.trend .basis {
+  stroke: var(--neutral);
+  stroke-width: 1;
+}
+.trend .flaeche {
+  fill: transparent;
+}
+.achse {
+  fill: var(--grau);
+  font-size: 12px;
+}
+.rechts {
+  text-anchor: end;
+}
+.mitte {
+  text-anchor: middle;
+}
+figcaption {
+  font-size: 14px;
+  color: var(--grau);
+  margin: 4px 0 8px;
+}
+.marke {
+  margin-right: 12px;
+}
+.marke::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 3px;
+  border-radius: 2px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: var(--neutral);
+}
+.marke.eigene::before {
+  background: var(--blau);
+}
+.klein summary {
+  padding: 11px 0;
+  font-size: 15px;
+}
+.rollen {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+th,
+td {
+  text-align: right;
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--linie);
+  font-weight: 400;
+}
+th:first-child {
+  text-align: left;
+}
+thead th {
+  font-weight: 600;
+}
+
+.methodik h2 {
+  font-size: 17px;
+  padding: 8px 16px 0;
+  margin: 8px 0 4px;
+}
+summary {
+  min-height: 44px;
+  padding: 11px 16px;
+  cursor: pointer;
+  color: var(--blau);
+}
+details p,
+details ul {
+  font-size: 15px;
+  padding-right: 16px;
+  max-width: 70ch;
+}
+details p {
+  padding-left: 16px;
+  margin-bottom: 12px;
+}
+details ul {
+  margin: 0;
+  padding-bottom: 16px;
+}
+details li {
+  margin-bottom: 6px;
+  overflow-wrap: break-word;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .spur span {
+    transition: width 0.3s;
+  }
+}
+
+#kartenwahl {
+  margin-bottom: 12px;
+}

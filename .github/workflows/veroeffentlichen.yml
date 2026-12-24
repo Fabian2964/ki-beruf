@@ -1,0 +1,109 @@
+name: Prüfen und veröffentlichen
+on:
+  push:
+  schedule:
+    - cron: "17 4 * * 1" # montags: neue Zahlen der Bundesagentur suchen
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  aktualisieren:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs:
+      neu: ${{ steps.bauen.outputs.neu }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python skripte/laden.py "$(python -c "import json; print(json.load(open('docs/daten/deutschland.json'))['stand'])")"
+      - id: bauen
+        run: |
+          if ls .cache/ba/01-*.xlsx >/dev/null 2>&1; then
+            python skripte/bauen.py
+            echo "neu=ja" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.bauen.outputs.neu == 'ja'
+        uses: actions/upload-artifact@v7
+        with:
+          name: daten
+          path: docs/daten
+
+  pruefen:
+    needs: aktualisieren
+    if: ${{ !cancelled() && needs.aktualisieren.result != 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - if: needs.aktualisieren.outputs.neu == 'ja'
+        uses: actions/download-artifact@v8
+        with:
+          name: daten
+          path: docs/daten
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: npm ci
+      - run: pip install -r requirements.txt ruff==0.16.9
+      - run: npm run format:pruefen
+      - run: ruff format --check . && ruff check .
+      - run: npm test
+      - run: npm run test:python
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:browser
+
+  sichern:
+    needs: [aktualisieren, pruefen]
+    if: ${{ !cancelled() && needs.pruefen.result == 'success' && needs.aktualisieren.outputs.neu == 'ja' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: daten
+          path: docs/daten
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/daten
+          git diff --cached --quiet || git commit -m "Neue Beschäftigtenzahlen der Bundesagentur"
+          git push
+
+  veroeffentlichen:
+    needs: [aktualisieren, pruefen, sichern]
+    if: ${{ !cancelled() && needs.pruefen.result == 'success' && needs.sichern.result != 'failure' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - if: needs.aktualisieren.outputs.neu == 'ja'
+        uses: actions/download-artifact@v8
+        with:
+          name: daten
+          path: docs/daten
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v5

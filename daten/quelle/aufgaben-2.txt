@@ -1,0 +1,160 @@
+5230|2 Eintrittskarten ausgeben|5 Beträge an der Kasse berechnen|3 Geld zählen und Kasse abrechnen|1 Wechselgeld und Belege herausgeben|7 Waren einpacken
+5241|3 Für Fotos posieren|4 Für Werbung und Film posieren|1 Mode vorführen|0 Kleidung anprobieren|2 Für Kunstwerke Modell stehen
+5242|3 Bestellungen aufnehmen und Lieferung vereinbaren|2 Waren verkaufen oder Kunden weiterleiten|0 Produkte vorführen|1 Fragen zur Anwendung beantworten|4 Proben und Kataloge verteilen
+5243|5 Listen möglicher Kunden erstellen|2 Bestellungen erfassen und weitergeben|3 Rechnungen und Verträge vorbereiten|4 Prospekte verteilen|6 Zu Kunden fahren und Ware mitbringen
+5244|3 Termine für den Außendienst vereinbaren|6 Anrufe und Erfolge auswerten|7 Berichte über Verkaufsaktionen schreiben|1 Kunden am Telefon gewinnen|5 Hinweise auf Wettbewerber weitergeben
+5245|7 Bestände prüfen und Berichte schreiben|5 Kassieren|0 Fahrzeuge betanken|6 Zapfsäulen und Gelände reinigen|2 Scheiben waschen
+5246|1 Kunden beraten und Bestellungen aufnehmen|7 Kassieren|0 Speisen an der Theke ausgeben|2 Lebensmittel putzen, schälen und schneiden|3 Einfache Speisen zubereiten und aufwärmen
+5311|7 Beobachtungen zu Kindern dokumentieren|3 Material für Lern- und Spielangebote vorbereiten|2 Mit Kindern spielen und vorlesen|6 Kinder beim Spielen beobachten|0 Beim Waschen, Anziehen und Essen helfen
+5312|4 Unterrichtsmaterial vorbereiten und kopieren|5 Computer und Medientechnik bedienen|6 Material austeilen und einsammeln|2 Kinder mit Förderbedarf beim Lernen begleiten|3 Kindern soziales Miteinander beibringen
+5321|5 Zustand der Patienten beobachten und melden|0 Patienten und Bewohner betreuen|1 Beim Waschen, Essen und Anziehen helfen|3 Zimmer sauber halten und Betten beziehen|2 Patienten umlagern und transportieren
+5322|8 Arzttermine planen und begleiten|1 Pflege und Veränderungen dokumentieren|5 Zuhören, reden und vorlesen|0 Beim Waschen, Essen und Anziehen helfen|2 Beim Aufstehen und Bewegen helfen
+5329|1 Medikamente beschriften und auffüllen|3 Patienten auf Untersuchungen vorbereiten|5 Röntgenaufnahmen machen|4 Instrumente bereitlegen und anreichen|0 Instrumente reinigen und sterilisieren
+5411|5 Über Brandschutz aufklären|4 Ausbreitung gefährlicher Stoffe verhindern|0 Zu Bränden und Unfällen ausrücken|2 Besondere Brände in Betrieben bekämpfen|3 Menschen aus Gefahr retten
+5412|2 Verkehr regeln|3 Opfern von Unfällen und Verbrechen helfen|1 Verdächtige verfolgen und festnehmen|0 Streife fahren und Ordnung sichern
+5413|5 An der Wiedereingliederung mitwirken|2 Gefangene bei Arbeit und Essen beaufsichtigen|1 Zellen, Schlösser und Türen kontrollieren|3 Verhalten beobachten und Störungen verhindern|4 Rundgänge machen
+5414|1 Zugang zu Gebäuden kontrollieren|3 Auf Alarme reagieren|4 Reisende und Gepäck am Flughafen kontrollieren|5 Geld und Wertsachen transportieren|2 Vor Ort für Ordnung sorgen
+5419|3 Parkverstöße kontrollieren|2 Beschwerden über Tiere nachgehen|4 Verkehr regeln|1 Menschen sicher über die Straße bringen|0 Badende beaufsichtigen und retten
+6111|0 Märkte beobachten und Anbau planen|9 Erzeugnisse vermarkten und verkaufen|10 Beschäftigte anleiten|5 Ernten und kranke Pflanzen entfernen|1 Boden bearbeiten und düngen
+6112|0 Märkte beobachten und Anbau planen|9 Erzeugnisse vermarkten und verkaufen|10 Beschäftigte anleiten|5 Bäume und Sträucher pflegen und abernten|1 Boden bearbeiten und düngen
+6113|10 Erzeugnisse vermarkten und verkaufen|0 Märkte beobachten und Anbau planen|11 Beschäftigte anleiten|3 Bäume, Hecken und Rasen schneiden|6 Pflanzen aus Samen und Stecklingen ziehen
+6121|0 Märkte beobachten und Tierhaltung planen|11 Tiere und Erzeugnisse vermarkten|12 Beschäftigte anleiten|4 Tiere treiben und auf die Weide bringen|3 Tiere pflegen, scheren und markieren
+6122|0 Märkte beobachten und Geflügelhaltung planen|10 Einkauf, Verkauf und Transport organisieren|11 Beschäftigte anleiten|3 Futter mischen und Tränken füllen|7 Ställe und Maschinen reinigen und warten
+6123|0 Märkte beobachten und Bienenhaltung planen|5 Einkauf, Verkauf und Transport organisieren|6 Beschäftigte anleiten|1 Bienen und Futter beschaffen|2 Bienen halten und Honig ernten
+6129|0 Märkte beobachten und Tierhaltung planen|7 Erzeugnisse vermarkten und verkaufen|8 Beschäftigte anleiten|3 Tiere züchten und bei Geburten helfen|5 Tiere schlachten und verarbeiten
+6130|0 Märkte beobachten, Anbau und Tierhaltung planen|8 Tiere und Erzeugnisse vermarkten|9 Beschäftigte anleiten|4 Tiere züchten und versorgen|2 Säen, pflegen und ernten
+6210|9 Waldarbeiter anleiten|5 Waldbrände erkennen und melden|7 Forstmaschinen fahren und warten|2 Bäume mit der Motorsäge fällen|4 Stämme stapeln und verladen
+6221|7 Erzeugnisse ausliefern und vermarkten|1 Wachstum und Umweltdaten erfassen|9 Hilfskräfte anleiten|5 Fische reinigen und für den Versand vorbereiten|6 Becken, Boote und Geräte warten
+6222|6 Fänge, Wetter und Kosten dokumentieren|1 Fanggebiet wählen und Kurs berechnen|9 Fischfang und Crew leiten|7 Fang sortieren und kühlen|0 Netze vorbereiten und flicken
+6223|5 Fang, Wetter und Seegang dokumentieren|4 Fischfang und Crew leiten|8 Crew auswählen und einarbeiten|7 Fang reinigen und einfrieren|0 Netze vorbereiten und flicken
+7111|6 Handwerker und Hilfskräfte koordinieren|5 Fachfirmen beauftragen|4 Gebäude instand halten|2 Dachbalken setzen und Dächer decken|3 Böden ebnen
+7112|0 Wände aus Stein und Ziegel mauern|2 Terrassen und Gartenmauern bauen|1 Gehwege und Pflaster verlegen
+7113|1 Steinblöcke auswählen und einstufen|3 Schablonen fertigen und Steine anzeichnen|4 Schriften und Figuren in Stein hauen|5 Denkmäler und Grabmale setzen|0 Steine in Platten und Blöcke spalten
+7114|1 Schalungen bauen|0 Decken und Wände aus Stahlbeton herstellen|3 Betonflächen glätten|2 Öffnungen mit Zement verschließen|4 Terrazzoböden auftragen
+7115|4 Holzeinbauten herstellen und reparieren|3 Kulissen bauen|0 Holz in Werkstatt und Baustelle bearbeiten|2 Türen, Fenster und Wände einbauen|1 Holztragwerke errichten
+7119|2 Gebäude abreißen|1 Gerüste aufbauen|0 In großer Höhe an Bauwerken arbeiten
+7121|0 Pläne prüfen und Material bestimmen|2 Dächer abdichten und verkleiden|3 Material zuschneiden und anpassen|4 Dächer mit Reet decken|1 Dächer mit Ziegeln und Schiefer decken
+7122|1 Teppich und Beläge verlegen|3 Fliesen und Mosaike legen|0 Böden für Beläge vorbereiten|2 Wände für Fliesen vorbereiten
+7123|1 Stuckelemente anfertigen und anbringen|6 Dämm- und Brandschutzputz auftragen|5 Verzierungen aus Gips herstellen|2 Gipsplatten zuschneiden und befestigen|3 Fugen verspachteln und schleifen
+7124|4 Kessel und Rohre dämmen|3 Pläne prüfen und Dämmstoff bestimmen|5 Kälte- und Klimaanlagen dämmen|1 Dämmplatten an Wänden und Decken anbringen|2 Dämmstoff in Hohlräume einblasen
+7125|3 Glaswände und Kunstverglasungen gestalten|2 Autoscheiben einbauen|0 Glas zuschneiden und in Fenster einsetzen|1 Glas und Spiegel in Räumen einbauen
+7126|0 Pläne für Leitungen und Lüftung lesen|4 Anlagen und Rohre prüfen|1 Rohre schneiden, verbinden und reparieren|2 Heizungen, Spülen und Toiletten einbauen|3 Abwasserrohre verlegen
+7127|0 Pläne und Zeichnungen lesen|3 Anlagen testen, Fehler finden und warten|1 Kompressoren und Motoren einbauen|2 Leitungen und Geräte verbinden
+7131|1 Farben auswählen und mischen|2 Flächen am Gebäude streichen oder spritzen|4 Farben und Lacke auftragen|3 Tapezieren|0 Untergründe reinigen und vorbereiten
+7132|1 Fahrzeuge lackieren|2 Produkte aus Metall und Holz lackieren|0 Oberflächen vorbereiten und entfetten
+7133|0 Fassaden reinigen|1 Schornsteine kehren|2 Asbest und Schimmel entfernen
+7211|1 Kerne für Gussformen herstellen|0 Gussformen herstellen|4 Modelle einlegen und Formen schließen|6 Formen öffnen und Modelle entnehmen|5 Eingusskanäle schneiden
+7212|6 Schweißvorgang überwachen|7 Werkstücke auf Fehler prüfen und messen|1 Schweißmaschinen bedienen|0 Metallteile schweißen|2 Blei mit dem Brenner verarbeiten
+7213|5 Material und Montageschritte festlegen|4 Baupläne in Werkstattzeichnungen übertragen|6 Qualität und Einbau prüfen|2 Kessel und Behälter bauen und reparieren|0 Bleche anzeichnen
+7214|3 Metallteile von Schiffen montieren|4 Stahlplatten im Schiffbau anpassen|5 Metallteile nieten|0 Metall zum Bohren und Schneiden anzeichnen|2 Stahlgerüste für Gebäude und Brücken errichten
+7221|6 Maschinenteile messen und prüfen|5 Aufträge und Zeichnungen auswerten|1 Metall am Hammer schmieden|4 Draht ziehen|3 Schmiedepressen bedienen
+7222|1 Schablonen und Skizzen anfertigen|0 Technische Zeichnungen auswerten|2 Maße und Toleranzen berechnen|9 Maße auf Metall anreißen|6 Kleine Waffen reparieren
+7223|4 Werkstücke messen und auf Fehler prüfen|3 Maschinen beobachten und nachstellen|0 Werkzeugmaschinen einrichten|2 Kunststoffe und andere Stoffe zerspanen|5 Abgenutzte Werkzeuge wechseln
+7224|4 Maschinenlauf überwachen|5 Oberflächen fühlen, messen und prüfen|1 Werkzeuge schärfen|0 Schleif- und Poliermaschinen bedienen|6 Schleifscheiben auswählen und einbauen
+7231|0 Fehler an Motor und Teilen finden|1 Motoren prüfen und warten|4 Bremsen und Lenkung einbauen und einstellen|2 Motoren und Motorteile austauschen|7 Motoren nach der Reparatur zusammenbauen
+7232|7 Wartung und Reparaturen dokumentieren|4 Handbücher und Vorgaben auswerten|2 Flugzeugteile untersuchen|5 Flugzeugteile warten und reparieren|9 Bauteile und Instrumente anschließen
+7233|2 Neue Maschinen prüfen und testen|5 Reparierte Maschinen probelaufen lassen|6 Reparaturen und Wartung dokumentieren|1 Maschinen ölen und schmieren|3 Maschinen zerlegen und reparieren
+7234|0 Fahrräder prüfen und reparieren|2 Bremsen, Schaltung und Räder tauschen|5 Neue Fahrräder zusammenbauen|1 Lager reinigen und schmieren|3 Reifen wechseln
+7311|3 Ganggenauigkeit von Uhren prüfen|4 Genauigkeit von Messgeräten prüfen|8 Wetterinstrumente testen und einstellen|9 Masten, Schalttafeln und Kabel reparieren|2 Uhrenteile reinigen
+7312|2 Instrumente anspielen und Klang prüfen|3 Saiten stimmen|4 Orgelpfeifen einstellen|8 Klappen an Blasinstrumenten ausrichten|6 Trommelfelle aufziehen
+7313|10 Fertige Stücke mit der Lupe prüfen|6 Edelsteine untersuchen|1 Schmuck entwerfen|0 Schmuck von Hand gießen|9 Feine Lagersteine schleifen
+7314|2 Zeichnungen und Kundenwünsche auswerten|10 Verkauf und Ausstellungen vorbereiten|6 Maschinen für die Tonverarbeitung einstellen|0 Keramik und Porzellan herstellen|7 Oberflächen glätten
+7315|5 Messwerte und Bildschirme überwachen|8 Produkte messen und prüfen|4 Aufträge und Maße auswerten|11 Glas verspiegeln|12 Glas auf Maß schneiden und schleifen
+7316|2 Linien, Farben und Formen gestalten|5 Muster und Schriften entwerfen|3 Schilder gestalten und malen|1 Verzierungen auf Gegenstände übertragen|9 Buchstaben und Schilder ausschneiden
+7317|2 Glas und Keramik frei bemalen|3 Gebrauchsgegenstände schnitzen und flechten|4 Dekorative Gegenstände schnitzen und bemalen|0 Holz, Stroh und Rohr vorbereiten|10 Besen und Bürsten binden
+7318|10 Naturfasern einstufen|0 Fasern spinnen und färben|2 Leder färben und verarbeiten|8 Häkeln und Borten fertigen|11 Wolle waschen
+7321|1 Bilder, Texte und Layouts am Computer erstellen|5 Druckproben prüfen und korrigieren|3 Bilder scannen und Farben korrigieren|2 Druckplatten herstellen|6 Druckzylinder vorbereiten
+7322|8 Digitale Druckbilder erstellen|2 Druckqualität mit der Vorlage abgleichen|6 Maschinenlauf überwachen|7 Maschinen warten und reinigen|5 Papier einlegen
+7323|6 Kopier- und Reprotechnik bedienen|0 Bindemaschinen einrichten und überwachen|5 Druckerzeugnisse veredeln|2 Bögen falzen und heften|1 Bücher binden und reparieren
+7411|1 Schaltpläne auswerten und Ablauf festlegen|7 Stromkreise durchmessen|3 Anlagen auf Gefahren und Mängel prüfen|6 Schaltschränke setzen und anschließen|4 Kabel zuschneiden und anschließen
+7412|2 Elektrische Produkte prüfen und testen|3 Elektrische Anlagen in Betrieb nehmen und warten|1 Teile in Geräten einbauen und reparieren|6 Defekte Teile austauschen|4 Aufzüge einbauen und warten
+7413|5 Defekte Schalter und Sicherungen erkennen|2 Sicherheitsregeln einhalten und absperren|0 Strom- und Bahnleitungen bauen und reparieren|3 Leitungen erden und freischalten|4 An Masten in der Höhe arbeiten
+7421|8 Wartung und Reparaturen dokumentieren|5 Messdaten auswerten und Fehler finden|0 Elektronische Geräte prüfen|7 Bauteile zu Systemen verbinden|1 Verschlissene Teile tauschen
+7422|3 Technisch beraten und Netze überwachen|0 Computer und Datentechnik warten und reparieren|2 Funk- und Netztechnik einbauen|6 Antennen einbauen und warten|5 Datenkabel verbinden
+7511|7 Fleisch oder Fisch verkaufen|3 Wurst herstellen|4 Fleisch und Fisch pökeln|1 Tierkörper zerlegen|0 Schlachten
+7512|3 Rohstoffe auf Qualität prüfen|5 Sauberkeit und Betrieb vor dem Backen prüfen|1 Süßwaren von Hand herstellen|6 Backzeit und Ofen überwachen|4 Gebäck glasieren und verzieren
+7513|7 Zutaten und Testergebnisse dokumentieren|6 Qualität überwachen und Proben nehmen|0 Milch erhitzen und einstellen|1 Rahm trennen und Butter herstellen|4 Käse salzen und pflegen
+7514|3 Zutaten zum Haltbarmachen mischen|0 Säfte pressen|2 Obst und Gemüse einkochen oder trocknen|4 Konserven abfüllen|1 Öle gewinnen
+7515|3 Güteklassen dokumentieren|1 Qualität und Wert einschätzen|2 Schlechte Ware aussortieren|0 Lebensmittel testen, riechen und schmecken|4 Produkte wiegen und messen
+7516|0 Tabakblätter einstufen|1 Tabak mischen|2 Tabak befeuchten|4 Zigarren und Zigaretten herstellen|3 Blattrippen entfernen
+7521|7 Produktionsberichte führen|1 Anlagen und Messwerte überwachen|2 Druck, Hitze und Holzschutzmittel steuern|0 Trockenöfen und Tränkanlagen bedienen|6 Material transportieren
+7522|1 Pläne prüfen und Maße kontrollieren|3 Möbel bauen und aufarbeiten|4 Möbel mit Furnier und Schnitzerei verzieren|0 Holz mit Maschinen und Hand bearbeiten|5 Oberflächen schleifen und lackieren
+7523|5 Vorgaben und Anweisungen auswerten|4 Holzbearbeitungsmaschinen einstellen|2 Passende Sägen und Fräser auswählen|3 Sägeblätter und Fräser einbauen|1 Voreingestellte Maschinen bedienen
+7531|3 Schnittmuster anpassen|1 Stoffe und Leder auswählen|2 Kleidung umändern|4 Maßkleidung anpassen und nähen|8 Perücken knüpfen
+7532|1 Schnittmuster am Computer erstellen|2 Maße für Größen berechnen|3 Nähte und Falten auf Teilen markieren|10 Leder zum Zuschneiden auflegen|9 Überstehendes Material abschneiden
+7533|7 Stoffe besticken|2 Passendes Garn auswählen|5 Ausgebesserte Stellen sauber zuschneiden|0 Schäden an Stoff von Hand reparieren|3 Löcher stopfen und Risse nähen
+7534|0 Kunden beraten und Kosten schätzen|10 Räume mit Innenarchitekten ausstatten|1 Schnittmuster für Polster erstellen|4 Polsterbezüge von Hand nähen|8 Lederbezüge an Prothesen reparieren
+7535|0 Häute und Felle sortieren|10 Leder färben|12 Leder mit Lösungen und Ölen behandeln|1 Häute säubern|4 Felle scheren
+7536|5 Zeichnungen und Kundenwünsche auswerten|7 Leder auf Stärke und Farbe prüfen|6 Aufträge auswerten|12 Sättel und Taschen fertigen und reparieren|9 Risse nähen und Löcher flicken
+7541|11 Aufgabe und Bedingungen klären|5 Zustand von Wracks melden|10 Unter Wasser Kontakt nach oben halten|6 Hindernisse unter Wasser beseitigen|9 Muscheln und Schwämme sammeln
+7542|10 Verbrauch von Sprengstoff dokumentieren|1 Lage und Tiefe der Bohrlöcher planen|2 Bohrlöcher prüfen|7 Bohrlöcher füllen und verdichten|0 Sicherheit am Sprengplatz gewährleisten
+7543|8 Testdaten auswerten|5 Prüfergebnisse dokumentieren|3 Zeichnungen und Vorgaben auswerten|7 Produkte mit Messwerkzeug vermessen|1 Fasern einstufen
+7544|1 Mittel nach Anleitung mischen|5 Spritzgeräte befüllen|0 Sprühgeräte bedienen|4 Schläuche und Düsen führen|3 Schädlinge bekämpfen und Fallen aufstellen
+7549|1 Linsen schleifen und polieren|0 Optisches Glas erhitzen und pressen
+8111|7 Schichtberichte ausfüllen|4 Schächte und Stollen vortreiben|8 Gesteinsproben nehmen|1 Bohrgeräte bedienen|3 Stollen abstützen
+8112|8 Mengen und Maße dokumentieren|7 Verarbeitetes Material prüfen|6 Messgeräte und Ventile überwachen|9 Steine sortieren und stapeln|1 Steinblöcke zum Sägen auflegen
+8113|6 Bohrungen dokumentieren|9 Bohrteam anleiten|4 Anzeigen und Geräusche überwachen|8 Alte Bohrlöcher verschließen|0 Bohranlagen auf- und abbauen
+8114|8 Produktionsdaten prüfen und führen|5 Pläne prüfen und Material auswählen|7 Proben nehmen und Mischung anpassen|2 Mischanlagen für Beton bedienen|4 Beton und Stein schneiden und schleifen
+8121|7 Proben auswerten und Protokolle schreiben|3 Ventile und Pumpen einstellen|2 Anzeigen und Produkte überwachen|6 Maschinen auf Störungen prüfen|1 Maschinen zum Schmelzen und Walzen bedienen
+8122|6 Dicke der Beschichtung messen und dokumentieren|1 Galvanikanlagen bedienen|2 Tauchbäder bedienen|7 Lösungen ansetzen|0 Metallteile maschinell reinigen
+8131|4 Proben prüfen und Daten erfassen|1 Reaktionen und Abläufe überwachen|2 Messgeräte und Anzeigen überwachen|0 Maschinen anfahren und steuern|5 Maschinen reinigen und reparieren
+8132|4 Entwicklungsmaschinen einstellen|1 Fotodruckanlagen bedienen|6 Fotos verarbeiten|0 Maschinen für Film und Fotopapier bedienen|2 Filme in der Dunkelkammer vorbereiten
+8141|4 Produkte auf Fehler prüfen|3 Reifenmaschinen bedienen|0 Maschinen zum Mischen von Gummi bedienen|2 Gummi formen und pressen|5 Reifen reparieren
+8142|4 Produkte auf Fehler prüfen|2 Maschinen für Laminate bedienen|0 Maschinen zum Mischen von Kunststoff bedienen|6 Kontaktlinsen und Brillenteile fertigen|3 Kabel ummanteln
+8143|2 Maschinen für Umschläge und Tüten bedienen|0 Maschinen für Karton bedienen|1 Pressen für Becher und Behälter bedienen
+8151|2 Maschinen zum Mischen von Fasern bedienen|1 Maschinen zum Reinigen von Garnresten bedienen|6 Spinnmaschinen bedienen|9 Stoffe wasserabweisend machen|10 Walzen reinigen
+8152|0 Strickmaschinen einrichten und bedienen|2 Webmaschinen überwachen|10 Ursachen für Stillstand finden|11 Nadeln und Teile tauschen|12 Maschinen reinigen und schmieren
+8153|6 Nähte und Maschinenlauf überwachen|3 Kettel- und Kappnahtmaschinen bedienen|0 Kleidung an der Maschine nähen|1 Knöpfe und Reißverschlüsse anbringen|4 Pelzteile zusammennähen
+8154|9 Programme an der Maschine eingeben|10 Anzeigen und Stoffbahnen überwachen|3 Maschinen zur Seidenbehandlung bedienen|7 Maschinen zur Fellreinigung bedienen|11 Filter reinigen und Maschinen schmieren
+8155|6 Maschinen zum Spalten von Häuten bedienen|0 Maschinen zum Reinigen von Häuten bedienen|9 Maschinen zum Färben von Leder bedienen|1 Maschinen zum Scheren von Fellen bedienen|2 Maschinen zum Enthaaren bedienen
+8156|2 Maschinen für Taschen und Gürtel bedienen|0 Maschinen zum Zuschneiden von Schuhteilen bedienen|1 Maschinen zum Nähen von Schuhen bedienen
+8157|8 Wäsche verpacken und Aufträge vorbereiten|7 Wäsche für die Abholung einräumen|5 Wäsche mangeln und pressen|2 Flecken entfernen und Knöpfe annähen|3 Waschmaschinen und Trockner befüllen
+8159|4 Maschinen zum Vermessen von Leder bedienen|0 Maschinen für Hüte bedienen|3 Garn aufwickeln|1 Maschinen für Borten bedienen|2 Stoffe maschinell falten
+8160|5 Zutaten maschinell mischen und mahlen|3 Maschinen für Käse, Nudeln und Eis bedienen|4 Anlagen zum Kühlen und Erhitzen bedienen|2 Brau- und Gäranlagen bedienen|0 Schlacht- und Zerlegemaschinen bedienen
+8171|7 Produktionsberichte führen|3 Abläufe mit der Leitwarte abstimmen|4 Messwerte auswerten und Prozesse anpassen|2 Maschinen an- und abfahren|5 Papierrollen einsetzen
+8172|1 Förderanlagen für Stämme steuern|3 Sperrholzpressen bedienen|0 Holz auf Größe und Qualität prüfen|2 Sägeanlagen bedienen|4 Sägewerk reinigen und schmieren
+8181|12 Produkte auf Risse und Farbe prüfen|5 Flachglasanlagen bedienen|0 Glasöfen bedienen|8 Ton maschinell mischen und kneten|3 Glas in Form pressen
+8182|2 Anlagen und Wasserstand überwachen|1 Messwerte auswerten und Störungen beheben|5 Schiffsmaschinen überwachen|6 Pumpen und Ventile bedienen|3 Öfen befeuern
+8183|2 Etikettiermaschinen bedienen|0 Verpackungsmaschinen bedienen|1 Abfüllmaschinen bedienen
+8211|2 Produktionsdaten erfassen|1 Zeichnungen und Aufträge auswerten|3 Fertige Baugruppen prüfen|0 Maschinen und Baugruppen montieren|4 Fehlerhafte Teile aussortieren
+8212|2 Produktionsdaten erfassen|1 Schaltpläne und Aufträge auswerten|4 Schaltungen und Baugruppen prüfen|0 Elektronische Bauteile montieren|3 Spulen wickeln
+8219|2 Produktionsdaten erfassen|4 Fehlerhafte Produkte aussortieren|1 Zeichnungen und Aufträge auswerten|3 Fertige Baugruppen prüfen|0 Bauteile zusammensetzen
+8311|4 Mit Zugteam und Leitstelle funken|3 Strecke, Signale und Anzeigen beobachten|0 Lokomotiven fahren|2 Züge im Bergbau fahren|1 U- und S-Bahnen fahren
+8312|1 Signale und Weichen stellen|3 Züge im Bergwerk zusammenstellen|2 Wagen rangieren und kuppeln|0 Güterzüge begleiten|4 Bremsen und Technik am Zug prüfen
+8321|3 Fahrten dokumentieren|4 Nachrichten überbringen|0 Mit dem Motorrad liefern|1 Verkehrsregeln beachten|2 Fahrzeug waschen und warten
+8322|5 Beste Strecke wählen|4 Standort und Aufträge per Funk abstimmen|3 Fahrpreis kassieren|2 Mit dem Gepäck helfen|7 Fahrgäste mit Behinderung ein- und aussteigen lassen
+8331|4 Licht, Heizung und Lüftung regeln|6 Fahrkarten verkaufen und prüfen|5 Verkehr beobachten|1 Bus oder Straßenbahn fahren|2 Türen öffnen und schließen
+8332|1 Beste Strecke wählen|4 Fahrzeug warten und Reparaturen veranlassen|2 Ladung sichern|0 Lastwagen fahren|3 Beim Be- und Entladen helfen
+8341|1 Forstmaschinen fahren|7 Maschinen warten und reparieren|2 Maschinen vorbereiten und ausrichten|0 Traktoren und Erntemaschinen fahren|4 Bäume maschinell greifen und fällen
+8342|3 Sand und Kies aus Gewässern baggern|0 Bagger fahren|5 Straßen mit der Walze verdichten|1 Gräben ausheben|4 Pfähle in den Boden rammen
+8343|2 Skilifte bedienen|4 Bewegliche Brücken bedienen|3 Seilfähren bedienen|1 Aufzüge auf Baustellen bedienen|6 Schwimmkräne bedienen
+8344|4 Fahrten und Pannen dokumentieren|0 Gabelstapler fahren und Ware stapeln|2 Fahrzeug auf Schäden prüfen|3 Fahrzeug warten|1 Paletten sicher aufnehmen
+8350|1 Schiff nach Anweisung steuern|0 Ausguck halten|2 Leinen und Festmacher bedienen|3 Ausrüstung an Bord warten|4 Deck reinigen und streichen
+9111|4 Lebensmittel und Vorräte einkaufen|3 Beim Kochen helfen und servieren|1 Wäsche waschen und bügeln|6 Fenster putzen|2 Geschirr spülen
+9112|1 Betten machen und Bäder reinigen|3 Müll einsammeln und entsorgen|2 Küchen reinigen und spülen|0 Böden und Möbel reinigen
+9122|2 Flecken entfernen|4 Scheiben putzen|5 Innenräume ausräumen und reinigen|0 Fahrzeuge waschen und polieren|3 Reifen und Radkästen reinigen
+9123|2 Passendes Reinigungsmittel wählen|0 Fenster und Glasflächen putzen|1 Mit Leitern und Hebebühnen arbeiten
+9129|4 Wasser und Filter von Keimen befreien|5 Schmutz aus Schwimmbecken absaugen|1 Flecken aus Teppichen entfernen|0 Teppiche und Polster reinigen|3 Fassaden mit Hochdruck reinigen
+9211|6 Erzeugnisse sortieren und verpacken|7 Gebäude, Zäune und Geräte ausbessern|1 Material auf- und abladen|2 Heu und Stroh stapeln|5 Von Hand pflanzen und ernten
+9212|3 Tiere beobachten und Auffälliges melden|5 Tiere treiben und trennen|8 Erzeugnisse sortieren und verpacken|7 Heu und Futter lagern|0 Gräben ausheben und reinigen
+9213|7 Tiere beobachten und Auffälliges melden|9 Erzeugnisse sortieren und verpacken|8 Tiere treiben und trennen|0 Gräben ausheben und reinigen|5 Von Hand pflanzen und ernten
+9214|7 Pflanzen ernten und verpacken|8 Gebäude, Zäune und Geräte ausbessern|3 Gärten gießen, jäten und mähen|6 Pflanzen von Hand pflegen|4 Gärten aufräumen
+9215|7 Forstwege und Geräte ausbessern|6 Samen sammeln und Setzlinge pflanzen|3 Nach Waldbränden Ausschau halten|5 Bäume mit Sägen fällen|4 Äste entfernen und Stämme zersägen
+9216|6 Beim Anlegen die Leinen bedienen|0 Fische und Muscheln füttern|3 Mit Netzen und Geräten fischen|5 Deck und Laderaum reinigen|1 Muscheln und Algen sammeln
+9311|0 Bei der Wartung im Bergwerk helfen|1 Geräte auf- und abbauen|4 Abraum und Material wegräumen|2 Stützen aus alten Stollen entfernen|3 Lose Felsteile entfernen
+9312|4 Baustellen räumen und reinigen|3 Baumaterial laden und transportieren|1 Kies verteilen|2 Stein und Beton mit dem Presslufthammer bearbeiten|0 Gräben und Löcher von Hand ausheben
+9313|1 Beton, Putz und Mörtel mischen|5 Baustellen räumen und reinigen|4 Baumaterial laden und transportieren|0 Bei Abbrucharbeiten helfen|2 Gräben und Löcher von Hand ausheben
+9321|2 Produkte von Hand etikettieren|0 Waren von Hand wiegen und verpacken|1 Produkte von Hand abfüllen
+9329|3 Produkte von Hand sortieren|2 Maschinen reinigen und Staus beseitigen|0 Material bringen und Fertiges abholen|1 Fahrzeuge be- und entladen
+9331|4 Kassieren|2 Fahrzeug auf Schäden prüfen|1 Fahrzeug durch den Verkehr lenken|0 Be- und entladen, Fahrgästen helfen|3 Fahrzeug warten
+9332|3 Kassieren|2 Tiere durch den Verkehr lenken|7 Wagen und Geräte warten|0 Tiere anschirren|4 Wagen mit Tieren ziehen lassen
+9333|0 Möbel und Geräte für den Transport verpacken|4 Waren tragen und stapeln|2 Fracht auf Förderbänder laden|1 Waren in Lkw, Schiffe und Flugzeuge laden|3 Schläuche an Tankschiffe anschließen
+9334|6 Kunden den Weg zur Ware zeigen|4 Fehlende Ware feststellen und holen|0 Waren ordentlich einräumen|1 Regale nach Haltbarkeit auffüllen|2 Abgelaufene Ware entfernen
+9411|5 Bestellungen aufnehmen und ausgeben|6 Zutaten bestellen und annehmen|7 Hygiene und Sicherheit einhalten|4 Arbeitsflächen und Geräte reinigen|3 Fertige Speisen aufwärmen
+9412|3 Vorräte auspacken, prüfen und lagern|2 Gerichte anrichten|1 Gemüse waschen, schälen und schneiden|0 Küche und Ausgabe reinigen|5 Einfache Speisen zubereiten
+9611|1 Auf dem Müllwagen mitfahren|2 Mülltonnen leeren|3 Müllwagen entladen|0 Abfall und Wertstoffe einsammeln
+9612|5 Wertstoffe verkaufen|3 Brauchbare Möbel und Geräte aussortieren|1 Papier, Glas und Plastik trennen|0 Abfall nach Wertstoffen durchsuchen|4 Wertstoffe von Hand transportieren
+9613|3 Laub, Schnee und Müll beseitigen|0 Straßen und Plätze fegen|2 Teppiche ausklopfen|1 Schnee schippen
+9621|4 Beste Strecke planen|5 Sendungen nach Route sortieren|3 Gepäck annehmen und markieren|0 Pakete und Nachrichten zustellen|2 Gepäck tragen
+9623|2 Zählerstände ablesen und erfassen|3 Ware und Einnahmen dokumentieren|5 Auffälligen Verbrauch prüfen|1 Münzautomaten leeren|0 Automaten auffüllen
+9629|0 Eintrittskarten verkaufen und kontrollieren|1 Karten auf Echtheit prüfen|6 Parkgebühren kassieren|7 Umkleiden und Schließfächer zuweisen|2 Gäste zum Ausgang führen

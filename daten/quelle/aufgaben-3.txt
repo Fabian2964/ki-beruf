@@ -1,0 +1,328 @@
+1111|2 Gesetze beschließen, ändern oder aufheben|5 Veranstaltungen besuchen und mit Bürgern sprechen|7 Als Regierungsmitglied Behörden leiten
+1112|2 Ziele für die Behörde festlegen|3 Programme entwickeln und auswerten|7 Vorhaben in Ausschüssen vorstellen|8 Umsetzung von Gesetzen beaufsichtigen
+1114|0 Grundsätze und Regeln der Organisation festlegen|1 Die Arbeit der Organisation steuern|5 Fachabteilungen aufbauen und leiten|6 Haushaltskontrolle sicherstellen
+1120|0 Das gesamte Unternehmen planen und steuern|4 Budgets aufstellen und Ausgaben kontrollieren|5 Personal und Geld freigeben|7 Sich mit Führungskräften beraten|8 Das Unternehmen nach außen vertreten|10 Einhaltung von Gesetzen sicherstellen
+1211|3 Budgets verwalten und Ausgaben kontrollieren|4 Abläufe in der Verwaltung festlegen|7 Das Unternehmen nach außen vertreten
+1212|0 Personalarbeit planen und steuern|1 Einstellung, Schulung und Beförderung organisieren|2 Tarif- und Lohnverhandlungen vorbereiten|5 Abläufe festlegen und steuern|8 Auswahl und Leistung des Personals überwachen|10 Das Unternehmen nach außen vertreten
+1213|0 Strategien und Programme entwickeln|3 Messgrößen für Ergebnisse festlegen|4 Tagesgeschäft planen und leiten|5 Fachleute für Strategie und Planung führen
+1219|1 Ausstattung und Verwaltung steuern|5 Verwaltungspersonal führen|6 Das Unternehmen nach außen vertreten|7 Budgets verwalten und Ausgaben kontrollieren|8 Tagesgeschäft planen und leiten
+1221|3 Vertriebs- und Marketingteam führen|5 Budgets aufstellen und Ausgaben kontrollieren|7 Das Unternehmen auf Messen vertreten
+1222|1 Werbeverträge aushandeln|3 Werbe- und Kommunikationsteam führen|6 Tagesgeschäft planen und leiten
+1223|1 Forschungsprogramm festlegen|2 Forschungsteam führen|3 Budgets aufstellen und Ausgaben kontrollieren
+1312|2 Verkauf mit Abnehmern vereinbaren|3 Verträge mit Fischern und Züchtern schließen|4 Bestände auf Krankheiten untersuchen lassen|5 Wachstum und Aufzucht verbessern|6 Wasserqualität überwachen|8 Zuchtbestand auswählen|10 Boote, Netze und Material einkaufen|11 Wartung von Booten und Technik organisieren
+1321|0 Produktionsstrategie festlegen|2 Betrieb der Anlagen und Qualität steuern|4 Sich mit anderen Führungskräften abstimmen|8 Marktchancen und neue Produkte erkennen|9 Rechtliche Vorgaben ermitteln und umsetzen|10 Angebote für Sonderfertigungen prüfen|11 Personal auswählen, schulen und führen
+1322|0 Fördermengen und Abbauorte festlegen|1 Leistung der Abbaustätten bewerten|3 Betrieb der Anlagen und Qualität steuern|8 Rechtliche Vorgaben ermitteln und umsetzen|9 Personal auswählen, schulen und führen
+1323|0 Baupläne und Vorgaben auswerten|1 Personal, Material und Geräte koordinieren|5 Einhaltung von Baurecht und Qualität sichern|6 Pläne bei Behörden einreichen|8 Bauabnahmen organisieren|10 Personal und Nachunternehmer führen
+1324|1 Lagerbestände kostengünstig planen|4 Versand mit Lkw, Bahn und Schiff überwachen|5 Warenbewegungen erfassen und nachbestellen|6 Bedarf mit Abteilungen und Kunden klären|8 Budgets verwalten und Ausgaben kontrollieren|9 Abläufe festlegen und steuern|10 Tagesgeschäft planen und leiten
+1330|0 IT-Bedarf mit Nutzern und Anbietern klären|1 IT-Strategie entwickeln|2 Auswahl und Einführung von Technik leiten|7 Budgets verwalten und Ausgaben kontrollieren|8 Abläufe festlegen und steuern|10 Das Unternehmen auf Fachtagungen vertreten
+1341|2 Betreuung der Kinder organisieren|3 Erzieherinnen und Erzieher anleiten|4 Gebäude und Ausstattung in Ordnung halten|8 Personal einstellen und fördern
+1342|0 Die Einrichtung leiten|1 Ärztliches, Pflege- und Verwaltungspersonal führen|4 Standards für die Versorgung entwickeln|5 Auslastung von Betten und Technik überwachen|8 Behörden zur Verbesserung der Versorgung beraten
+1343|0 Die Einrichtung leiten|3 Personal gewinnen und schulen|4 Standards für die Pflege entwickeln|7 Sich mit Trägern und Kostenträgern abstimmen|9 Die Einrichtung nach außen vertreten
+1344|0 Die Einrichtung leiten|1 Standards und Regeln entwickeln|6 Die Einrichtung nach außen vertreten|7 Budgets verwalten und Ausgaben kontrollieren|8 Abläufe festlegen und steuern
+1345|0 Bildungsangebote festlegen|2 Aufnahme der Schüler und Verwaltung steuern|4 Lehrkräfte und Lernende führen und beraten|5 Unterricht besuchen und beurteilen|9 Zusätzliche Mittel einwerben|10 Personal auswählen, schulen und führen
+1346|0 Die Filiale leiten|4 Kreditentscheidungen überwachen|5 Finanzielle Prüfungen durchführen|6 Geldfluss und Finanzberichte überwachen|8 Mit anderen Filialen zusammenarbeiten|9 Budgets verwalten und Ausgaben kontrollieren
+1349|0 Die Einrichtung leiten|1 Standards und Regeln entwickeln|2 Fach- und Verwaltungspersonal führen|7 Budgets verwalten und Ausgaben kontrollieren
+1411|0 Empfang, Reservierung und Zimmerservice leiten|2 Restaurant, Bar und Tagungen planen|3 Gesetzliche Vorgaben einhalten|6 Budget planen|7 Personal auswählen, schulen und führen
+1412|1 Besondere Veranstaltungen planen|5 Zufriedenheit der Gäste erfragen|6 Dienstpläne schreiben und Personal führen|7 Reservierungen annehmen und Gäste begrüßen|9 Arbeitsschutz einhalten
+1420|0 Sortiment, Bestände und Service festlegen|1 Einkauf, Marketing und Preise planen
+1431|0 Programm und Angebote planen|2 Trends verfolgen und Aufführungen organisieren|4 Einnahmen und Bestände prüfen|7 Personal auswählen und führen
+2111|1 Versuche zu Materie und Energie durchführen|3 Verfahren für Industrie und Medizin entwickeln|5 Genaue Messungen in der Medizin sicherstellen|7 Ärzte zu Strahlentherapie und Bildgebung beraten|9 Standards für Messungen entwickeln|10 Fachartikel und Berichte schreiben
+2112|0 Luftströmungen, Druck und Temperatur untersuchen|6 Einfluss von Industrie auf das Klima untersuchen|7 Neue Messgeräte mitentwickeln|8 Theorien und Methoden weiterentwickeln
+2113|1 Chemische Zusammensetzungen untersuchen|2 Verfahren zur Qualitätskontrolle entwickeln|3 Proben nehmen und Schadstoffe bestimmen|4 In Forschungsprojekten mit anderen Fächern arbeiten
+2114|0 Theorien und Methoden weiterentwickeln|1 Gesteine, Minerale und Fossilien untersuchen|3 Bei Tunneln, Dämmen und Bauten beraten|4 Messungen mit Fernerkundung durchführen|5 Aufbau der Erde berechnen|10 Grund- und Oberflächenwasser erforschen|11 Zu Entsorgung und Standortwahl beraten
+2120|0 Theorien und Methoden weiterentwickeln|1 Mathematische Modelle für die Praxis anwenden|2 Entscheidungsprobleme rechnerisch lösen|4 Finanzielle Risiken berechnen|7 Zu Erhebungs- und Auswertungsmethoden beraten
+2131|0 Im Labor und in der Natur forschen|3 Lebewesen mit Spezialgeräten untersuchen|6 Umweltverträglichkeit von Vorhaben prüfen
+2132|0 Boden-, Futter- und Wasserproben auswerten|2 Zu Schädlingen, Boden und Tierhaltung beraten|3 Einflüsse der Umwelt auf Erträge untersuchen|4 Wirkung von Anbaumethoden untersuchen|6 Böden erforschen|8 Wald- und Fischbestände bewirtschaften|10 Folgen von Bränden und Dürren bewältigen
+2133|3 Bestehende Umweltbelastungen prüfen|5 Betriebe zu Umweltproblemen beraten
+2141|3 Material, Maschinen und Abläufe festlegen|5 Standards für Qualität und Sicherheit setzen|7 Wartung von Gebäuden und Anlagen leiten|8 Zu neuen Produktionsverfahren beraten|9 Materialnachschub mit Einkauf und Lager abstimmen
+2142|5 Tragfähigkeit von Boden und Fels berechnen|6 Standsicherheit und Baustoffe prüfen
+2143|2 Technik für Umweltschutz entwickeln|4 Genehmigungen und Betriebsanweisungen pflegen|5 Sanierungen fachlich begleiten|7 Zur Reinigung belasteter Flächen beraten
+2144|2 Zu Schiffbau und Antrieben beraten und entwerfen|5 Kontrollen für sicheren Betrieb festlegen
+2145|0 Chemische Verfahren entwickeln|2 Regeln für sichere Produktion festlegen|4 Produktion laufend testen
+2146|0 Rohstoffvorkommen finden und Abbau planen|2 Bohrstellen festlegen|5 Methoden der Metallgewinnung erforschen|6 Metalle und Legierungen entwickeln
+2149|1 Medizinische Geräte entwerfen|4 Kerntechnische Anlagen entwerfen und überwachen|5 Kerntechnische Bauteile entwickeln|8 Gefahren erkennen und Schutzmaßnahmen einführen
+2151|1 Betrieb von Stromerzeugung und Netzen überwachen
+2152|1 Fertigung, Material und Qualität festlegen|4 Elektronik für Luftfahrt und Steuerungen entwerfen|7 Testverfahren für Bauteile entwickeln
+2153|0 Telekommunikationstechnik entwerfen und beraten|1 Fertigung, Material und Sicherheit festlegen
+2161|0 Theorien und Methoden der Architektur entwickeln|2 Zu Entwurf, Material und Bauzeit beraten|5 Stil, Kosten und Vorschriften abstimmen|8 Sich mit Fachplanern abstimmen
+2162|0 Theorien und Methoden weiterentwickeln|5 Stil, Kosten und Vorschriften abstimmen|6 Lösungen für Außenräume entwickeln|8 Sich mit Fachplanern abstimmen
+2163|1 Gestaltungskonzepte entwickeln|2 Form, Funktion und Umwelt vereinbaren|4 Entwürfe mit Kunden und Produktion aushandeln|5 Material und Verfahren auswählen
+2164|0 Entwicklung von Stadtgebieten planen|3 Nutzung von Flächen vorschlagen und darstellen|4 Behörden und Firmen zur Planung beraten
+2165|2 See- und Wasserkarten erstellen|5 Vermessungssysteme weiterentwickeln|7 Sich mit Fachleuten abstimmen
+2166|0 Ziele mit Auftraggebern klären|1 Anforderungen recherchieren|4 Komplexe Grafiken und Animationen entwerfen|7 Material und Medien auswählen|8 Entwurf für die Produktion dokumentieren
+2211|1 Untersuchungen anordnen und Befunde auswerten|2 Patienten dauerhaft behandeln und betreuen|4 Zu Gesundheit und Lebensweise beraten|5 An Fachärzte und Kliniken überweisen|6 Schwangere betreuen und überweisen|10 An Vorsorgeprogrammen mitwirken
+2212|0 Patienten untersuchen und befragen|1 Vorbefunde anderer Ärzte einbeziehen|2 Spezielle Untersuchungen anordnen|3 Behandlungen verordnen und überwachen|6 Befunde dokumentieren und austauschen|9 Todesursachen durch Obduktion klären|11 An Vorsorgeprogrammen mitwirken
+2221|0 Pflege planen und bewerten|1 Versorgung mit anderen Fachkräften abstimmen|2 Pflegepläne entwickeln und umsetzen|5 Schmerzen beobachten und lindern|8 Pflegeteam anleiten
+2222|0 Mütter und Babys rund um die Geburt betreuen|1 Familien beraten und Kurse geben|2 Schwangerschaft und Geburt begleiten
+2240|0 Patienten untersuchen und befragen|2 Röntgen, EKG und Labortests veranlassen|4 Bei Operationen assistieren|5 Heilungsverlauf überwachen
+2250|1 Tiere behandeln und Medikamente geben|3 Bei Geburten helfen und Zähne behandeln|5 Tiere impfen und auf Seuchen testen|6 Todesursachen klären
+2261|0 Erkrankungen an Zähnen und Mund feststellen|1 Vorbeugend behandeln|3 Schmerzmittel verordnen|5 Zähne ziehen und operieren|6 Abdrücke von Kiefer und Zähnen nehmen|7 Zahnersatz entwerfen und anpassen|8 Kaufunktion wiederherstellen
+2262|0 Rezepte prüfen und Arzneimittel abgeben|3 Arzneitherapie mit Ärzten abstimmen|6 Zu rezeptfreien Mitteln beraten|7 Apothekenteam anleiten|8 Arzneimittel und Kosmetik erforschen|9 Herstellung mit Fachleuten abstimmen|10 Arzneimittel auf Reinheit prüfen|12 Informationen zu Risiken aufbereiten
+2263|0 Programme für Umwelt- und Arbeitsschutz entwickeln|2 Vorbeugung gegen Krankheiten umsetzen|3 Gefahren erkennen und dokumentieren|5 Zum Schutz vor Schadstoffen beraten|8 Unfälle untersuchen und berichten
+2264|1 Behandlungsziele und Therapieplan festlegen|3 Übungen für zu Hause erklären
+2265|3 Ernährungsberatung und Kurse planen|4 Ernährung mit Ärzten und Pflege abstimmen
+2266|0 Hören und Sprechen beurteilen|2 Beratung und Sprachtherapie leiten
+2267|2 Augenkrankheiten erkennen und behandeln|6 Zu Kontaktlinsen und Sehen im Alter beraten
+2269|0 Patienten befragen und Tests durchführen|1 Behandlungspläne entwickeln und umsetzen|6 Erkrankungen der Füße behandeln
+2310|0 Lehrpläne und Kurse entwickeln|2 Diskussion und eigenes Denken anregen|5 Promovierende und Mitarbeitende betreuen|8 An Sitzungen und Tagungen teilnehmen
+2320|2 Unterricht halten und Diskussionen leiten|4 Arbeiten beurteilen und Rückmeldung geben|5 Prüfungen abnehmen|7 Projekte und Praktika betreuen|9 Im Betrieb schulen und Techniken zeigen
+2330|2 Fachunterricht vorbereiten und halten|3 Lernziele festlegen und erklären|5 Material an unterschiedliche Schüler anpassen|6 Leistung und Verhalten beurteilen|9 An Konferenzen teilnehmen|10 Ausflüge und Schulfeste organisieren
+2341|1 Kinder einzeln und in Gruppen unterrichten|3 Sport, Konzerte und Ausflüge gestalten|6 Leistung und Verhalten beurteilen|8 An Konferenzen teilnehmen|9 Elternabende vorbereiten und Gespräche führen
+2342|1 Sprache mit Geschichten und Liedern fördern|3 Entwicklung beobachten und Auffälliges erkennen|5 Kinder beaufsichtigen und Streit schlichten|8 Mit anderen Fachstellen zusammenarbeiten
+2351|0 Neue Unterrichtsmethoden erforschen|2 Zu Lehrmitteln und Medien beraten|4 Lehrkräfte fortbilden und beraten|5 Workshops und Tagungen leiten|9 Berichte und Empfehlungen schreiben
+2352|0 Fähigkeiten und Förderbedarf feststellen|2 Einzeln und in Gruppen unterrichten|3 Besondere Fördermethoden einsetzen|4 Regeln aufstellen und durchsetzen|7 Unterricht mit Kollegen planen|10 Sich mit Eltern und Fachleuten beraten
+2353|0 Sprachniveau einschätzen|3 Lernfortschritt prüfen|5 Lehrkräfte mit Förderprogrammen unterstützen
+2354|1 Unterricht planen und halten|4 Noten lesen und schreiben lehren|5 Passende Übungen und Stücke auswählen|6 Schüler beurteilen und ermutigen|8 Auf Prüfungen und Auftritte vorbereiten|10 Vorspiele organisieren
+2355|0 Können und Lernziele der Schüler einschätzen|1 Unterricht planen und halten|4 Passende Übungen auswählen|7 Auf Prüfungen und Auftritte vorbereiten|9 Aufführungen und Ausstellungen organisieren
+2356|0 Schulungsbedarf feststellen
+2359|0 -|1 Können und Lernbedarf einschätzen|5 Passende Übungen auswählen|6 Lernende beurteilen und ermutigen|8 Auf Prüfungen vorbereiten|9 Zu Kursen und Schullaufbahn beraten|11 Zu weiterem Lernen ermutigen
+2411|0 Zu Buchhaltung und Budgets beraten|2 Steuererklärungen erstellen und Mandanten vertreten|3 Gewinnprognosen und Budgets aufstellen
+2412|4 Geldanlagen überwachen und Pläne anpassen
+2413|4 Geldanlagen empfehlen|5 Ausgabepreise für Wertpapiere bestimmen|6 Anlagepläne ausarbeiten|7 Wertpapiere einer Branche vergleichen
+2421|1 Bestehende Abläufe analysieren|3 Lösungen für Organisationsprobleme entwickeln|6 Neue Abläufe und Aufgaben vorschlagen|8 Einhaltung von Verfahren prüfen
+2422|1 Gesetze und Regeln auf Lücken prüfen|6 Programme auf Übereinstimmung mit Zielen prüfen
+2424|1 Lernziele festlegen und Erfolge messen|3 Schulungen planen und durchführen|4 Externe Anbieter beauftragen
+2431|0 Werbekampagnen planen|1 Zu Zielgruppen und Strategie beraten|4 Trends der Verbraucher vorhersagen|7 Marktforschung beauftragen und durchführen
+2432|0 Kampagnen und Kommunikation planen|4 Interviews mit Medien organisieren|6 Fotos und Illustrationen beschaffen
+2433|3 Bedarf klären und Produkte empfehlen|4 Kundenwünsche in die Entwicklung einbringen|7 Kundenbedarf und Wettbewerber beobachten|8 Preise verhandeln und Verträge vorbereiten|9 Lieferung und Einbau organisieren|10 Verkaufsberichte schreiben|11 Nach dem Kauf Probleme klären
+2434|0 Aufträge gewinnen und verkaufen|2 Bedarf besprechen und fachlich beraten
+2511|1 Arbeitsabläufe analysieren|2 Schwachstellen finden und Verbesserungen empfehlen
+2512|1 Software entwerfen und entwickeln|4 Fehler beheben und Software anpassen|5 Entwicklung und Dokumentation leiten
+2521|2 Zu Datenbanksystemen beraten
+2523|1 Netze analysieren und überwachen|6 Datenverkehr und Auslastung überwachen
+2529|1 Nutzer zu IT-Sicherheit schulen|4 Zugriffsrechte und Sicherheitsdateien anpassen|6 Risiken bewerten und Systeme testen
+2611|0 Mandanten rechtlich beraten|2 Beweise sammeln und Beteiligte befragen|5 Vor höheren Gerichten auftreten|7 Vergleiche aushandeln|8 Gesetze und Verordnungen entwerfen
+2612|1 Verfahrensregeln auslegen und durchsetzen|4 Beweise würdigen und entscheiden
+2621|2 Herkunft von Kulturgütern erforschen|5 Historische Dokumente bewerten und ordnen|6 Fachartikel und Berichte schreiben|8 Ausstellungen organisieren und bekannt machen|9 Archivgut erwerben
+2622|0 Bestand aufbauen und pflegen|2 Medien ordnen und katalogisieren|5 Dienste an Nutzerbedarf anpassen|7 Fachartikel und Berichte schreiben
+2631|1 Empfehlungen für Politik und Firmen entwickeln|2 Wirkung von Geld- und Finanzpolitik prüfen|3 Produktion und Verbrauch vorhersagen|6 Theorien mit Statistik prüfen|8 Zur öffentlichen Finanzpolitik beraten|9 Fachartikel und Berichte schreiben|10 Einzelne Unternehmen untersuchen
+2632|1 Entwicklung des Menschen erforschen|3 Regionen und ihr Klima untersuchen|4 Theorien und Modelle entwickeln|8 Fachartikel und Berichte schreiben
+2633|1 Historische Quellen vergleichen|3 Zu Politik und Ideen forschen|4 Politische Entwicklungen beobachten
+2634|0 Tests zu Intelligenz und Persönlichkeit durchführen|1 Einflüsse auf Denken und Verhalten untersuchen|4 Psychische Erkrankungen erforschen|6 Tests für Schule und Beruf entwickeln
+2635|0 Gespräche mit Einzelnen und Familien führen|3 Beraten, vermitteln und Gruppen leiten|6 Straffällige bei der Rückkehr begleiten|8 Sich für Klienten in der Politik einsetzen|9 Vorbeugende Programme entwickeln|10 Mit anderen Stellen zusammenarbeiten
+2636|3 Seelsorge leisten|4 Glauben verbreiten|5 Predigten vorbereiten und halten|6 Religiöse Kurse leiten
+2641|1 Fakten und Hintergründe recherchieren
+2642|0 Nachrichten recherchieren und Menschen befragen|1 Über aktuelle Ereignisse berichten|4 Über Fachthemen berichten|5 Leitartikel und Kommentare schreiben|9 Material über Firmen zusammenstellen
+2643|1 Grammatiken und Wörterbücher erarbeiten
+2651|0 Ideen und Stil für Werke entwickeln|4 Bilder zeichnen und malen|7 Beschädigte Kunstwerke restaurieren
+2652|3 Orchester oder Chöre leiten|6 Als Solist oder im Chor singen|7 Üben und proben
+2653|1 Vor Publikum tanzen
+2654|2 Produktion planen und Termine steuern|3 Technisches Team führen
+2655|3 Zu Castings gehen|4 Für Aufführungen proben
+3111|1 Laborversuche durchführen und technisch unterstützen
+3112|3 Technische Probleme am Bau erkennen und lösen|6 Bauten während und nach dem Bau prüfen|7 Gebäude auf Brandgefahren prüfen|8 Zu Brandmeldern und Löschanlagen beraten
+3113|3 Betrieb und Wartung elektrischer Anlagen überwachen
+3114|0 Entwicklung und Tests von Elektronik unterstützen|4 Beim Aufbau elektronischer Systeme mitarbeiten
+3115|0 Entwicklung von Maschinen unterstützen|3 Betrieb und Wartung von Maschinen überwachen|4 Sicherheitsstandards für Schiffe entwickeln
+3117|1 Bei geologischen Untersuchungen mitarbeiten|3 Technik und Sicherheit im Bergbau überwachen|6 Metalle mit Mikroskop und Spektrometer prüfen
+3118|0 Skizzen in Werkzeichnungen umsetzen|3 Abbildungen für Handbücher erstellen|6 Detailzeichnungen von Maschinen anfertigen
+3122|0 Produktionsteam anleiten und abstimmen
+3123|2 Baufortschritt prüfen
+3131|2 Anlagen an- und abfahren und schalten
+3132|3 Abluft und Nebenanlagen regeln|4 Wasserproben nehmen und prüfen|5 Anlagen nach Messwerten einstellen
+3133|3 Anlagen an- und abfahren
+3135|3 Produktionsteam führen|5 Produktionsteam schulen
+3141|0 Versuche mitplanen und aufbauen|2 Proben sammeln und Kulturen anlegen|3 Routinetests durchführen|4 Qualität der Versuche überwachen|6 Proben aufbewahren und katalogisieren|7 Laborbuch führen|10 An Forschung und Entwicklung mitarbeiten|11 Laborbedarf bestellen
+3142|1 Boden- und Pflanzenproben sammeln|3 Schädlinge und Krankheitserreger bestimmen|5 Gewächshäuser und Zuchtprogramme betreuen|6 Saatgut auf Qualität prüfen
+3143|0 Waldbestand vermessen und erfassen|4 Holzvermessung und Brandschutz koordinieren|5 Holzernte beaufsichtigen|8 Forstliche Forschung unterstützen|9 Pflanz- und Einschlagpläne erstellen
+3152|1 Wache auf Deck und Brücke halten|2 Schiffe durch schwierige Gewässer lotsen|4 Wartung und Reparatur des Schiffs überwachen
+3153|0 Flugzeuge fliegen|2 Technische Systeme an Bord überwachen
+3154|0 Anflug und Abflug leiten|1 Flugzeuge im Luftraum leiten|2 Flugpläne prüfen und freigeben
+3155|1 Schaltungen für die Navigation mitentwerfen|4 Technische Probleme erkennen und lösen|6 Bestehende Anlagen an neue Technik anpassen|8 Kollegen schulen und anleiten
+3211|2 Geräte einstellen und Bildschirme überwachen|4 Patienten beobachten und Auffälliges melden|5 Strahlendosis messen und dokumentieren
+3212|0 Blut und Körperflüssigkeiten analysieren|1 Analysegeräte bedienen und kalibrieren|3 Biologische Proben untersuchen|7 Krankheitserreger anzüchten und bestimmen|8 Zellen unter dem Mikroskop beurteilen
+3213|0 Arzneimittel unter Aufsicht herstellen|1 Arzneimittel abgeben und erklären|3 Arzneimittel sicher lagern|7 Bestände bestellen und zählen
+3214|0 Patienten befragen und vermessen|3 Abdrücke anfertigen|4 Prothesen und Orthesen herstellen|6 Hilfsmittel reparieren und anpassen|9 Umgang mit Hilfsmitteln erklären
+3221|1 Medikamente geben und Wirkung beobachten
+3240|0 Zu Tierkrankheiten beraten|2 Kranke und verletzte Tiere behandeln|4 Tiere künstlich besamen|5 Tiere vorbereiten und festhalten|6 Bei der Narkose assistieren
+3251|3 Bei schwierigen Behandlungen assistieren|5 Instrumente vorbereiten und sterilisieren|7 Abdrücke und Röntgenbilder anfertigen
+3252|1 Patientenakten und Arztberichte bearbeiten
+3253|4 Menschen ohne Arztzugang aufsuchen
+3255|5 Schienen und Hilfsmittel anpassen
+3256|0 Patienten zur Krankengeschichte befragen|2 Patienten auf Untersuchungen vorbereiten|3 Instrumente vorbereiten und sterilisieren|4 Blut abnehmen und Proben vorbereiten|5 Patienten zu Medikamenten informieren
+3257|0 Betriebe zu Vorschriften beraten|3 Arbeitsbedingungen vor Ort erfragen|4 Lebensmittel und Waren kontrollieren|6 Betriebe auf Vorschriften prüfen|9 Kosten für Schutzmaßnahmen schätzen
+3258|3 Erste-Hilfe-Schulungen geben
+3259|4 Fortschritte und Warnzeichen beobachten|6 Informationen mit anderen Behandelnden teilen
+3312|5 Kreditunterlagen fertigstellen
+3313|0 Geschäftsvorgänge vollständig verbuchen
+3314|0 Statistische Berechnungen vorbereiten|3 Daten erheben und Qualität prüfen|4 Berechnungen mit Statistiksoftware durchführen
+3321|1 Art und Höhe des Risikos klären
+3322|0 Aufträge gewinnen und verkaufen|3 Eigenschaften der Produkte erklären
+3323|0 Verträge aushandeln und vergeben|2 Material und Dienstleistungen einkaufen|3 Angebote einholen und prüfen|5 Marktberichte lesen und Messen besuchen|6 Passende Waren auswählen
+3324|1 Kunden zu Kauf und Verkauf beraten
+3332|2 Bedarf im Kundengespräch klären|3 Räume, Technik und Catering koordinieren
+3333|4 Arbeitsverträge prüfen und unterzeichnen
+3334|0 Informationen zu Objekten und Kunden sammeln|1 Objekte zeigen und Bedingungen erklären
+3339|4 Versteigerungen leiten
+3341|1 Arbeitspläne erstellen und abstimmen
+3342|2 Rechtliche Post versenden|3 Akten und Bibliothek ordnen
+3343|0 Briefe und Protokolle entwerfen|1 Fristen vorschlagen und überwachen|3 Budgets und Verträge vorbereiten
+3344|2 Patienten beim Ausfüllen befragen|4 Patientenakten verwalten|6 Budgets und Verträge vorbereiten
+3351|2 Gepäck kontrollieren|5 Mit anderen Behörden zusammenarbeiten|7 Vor Gericht aussagen
+3355|5 Vor Gericht aussagen und berichten
+3411|1 Gerichtliche Schriftstücke zustellen|4 Sachverhalte und Rechtslage recherchieren|5 Mandanten beraten|6 Verträge und Grundbuchunterlagen prüfen|9 Für Auftraggeber ermitteln
+3412|1 Älteren und Menschen mit Behinderung Hilfe vermitteln|3 Zugang zu Beratung und Finanzhilfe erleichtern|5 Klienten passende Programme zuweisen|7 Kurse und Gruppen leiten|9 Kontakt zu Schulen und Ämtern halten
+3413|1 Glauben verkünden
+3421|5 Gegner und Bedingungen einschätzen|6 In Sportveranstaltungen antreten|7 Regeln der Sportart einhalten
+3422|0 Stärken und Schwächen erkennen|1 Training planen und leiten|4 Taktik entwickeln und Team anweisen|5 Leistung auswerten und Training anpassen|8 Zeit und Punkte erfassen|9 Leistung bewerten und Strafen verhängen
+3423|3 Übungen vormachen und erklären
+3431|0 Für Werbung, Industrie und Wissenschaft fotografieren|2 Kamera, Licht und Hintergrund wählen|3 Bild gestalten und Motiv fotografieren
+3432|0 Ziele mit Auftraggebern klären|1 Anforderungen an den Raum analysieren|5 Material und Möbel auswählen|7 Ausbau und Einrichtung koordinieren|9 Schaufenster gestalten
+3433|1 Vitrinen und Ausstellungsflächen gestalten|2 Licht und Technik aufbauen|5 Medien katalogisieren|7 Vorführ- und Kopiertechnik bedienen
+3434|3 Küchenteam leiten|4 Waren, Geräte und Arbeitsplätze prüfen|5 Speisen dekorativ anrichten|6 Köchinnen und Köche anleiten|9 Hygieneregeln erklären und durchsetzen
+3511|0 Computer und Zusatzgeräte bedienen|1 Befehle eingeben und Systeme steuern|3 Störungen melden
+3512|1 Systeme prüfen und Fehler erkennen|3 Täglichen Betrieb überwachen|5 Probleme und Lösungen dokumentieren|6 Technische Probleme nachstellen
+3513|1 Datenkommunikation betreiben und warten
+3514|2 Sicherheitsmaßnahmen umsetzen|3 Leistung analysieren und Verbesserungen empfehlen
+3521|4 Funk- und Satellitenanlagen steuern|5 Übertragungsprobleme erkennen und lösen
+4110|0 Informationen erfassen, ordnen und ablegen|2 Dokumente kopieren und faxen|5 Anfragen beantworten oder weiterleiten
+4120|1 Tabellen und Bürosoftware nutzen|5 Urlaub und Ansprüche der Mitarbeiter erfassen|6 Ablage organisieren
+4131|0 Texte nach Vorlage oder Diktat schreiben|4 Diktate in Kurzschrift aufnehmen
+4211|0 Ein- und Auszahlungen bearbeiten
+4221|2 Reisepläne ausarbeiten|4 Fahrkarten und Gutscheine ausstellen|7 Rechnungen erstellen und kassieren
+4222|0 Anrufe und Nachrichten von Kunden bearbeiten
+4224|0 Zimmerbelegung verwalten|1 Gäste anmelden und Schlüssel ausgeben|6 Gästerechnungen erstellen|7 Nachrichten annehmen und weiterleiten
+4229|0 Patienten für die Aufnahme befragen
+4323|0 Personen- und Güterverkehr terminlich steuern
+4411|0 Bücher ausgeben und zurücknehmen
+4416|0 Personaldaten zu Gehalt und Laufbahn pflegen|1 Akten für neue Beschäftigte anlegen
+5111|1 Sicherheitsregeln vorführen|2 Mahlzeiten und Getränke servieren|4 Reisende betreuen und Kabine sauber halten|5 Reisende im Notfall anleiten|9 Kabine für Start und Landung vorbereiten|10 Hilfsbedürftige Reisende erkennen
+5112|1 Schlafwagen und Fahrgäste betreuen|2 Beim Einsteigen und mit Gepäck helfen|4 Technik vor der Abfahrt prüfen|5 Zeichen zum Halten und Abfahren geben|7 Sicherheitsregeln durchsetzen
+5113|0 Reisegruppen begleiten|1 Durch Museen und Sehenswürdigkeiten führen|4 Auf Regeln und Sicherheit achten|6 Broschüren verteilen und Abläufe erklären
+5120|2 Qualität der Speisen prüfen|5 Küche kontrollieren und reinigen
+5131|2 Zu Speisen und Getränken beraten|4 Speisen und Getränke servieren
+5132|1 Getränke an der Bar servieren|5 Vorräte und Gläser auffüllen|7 Auf übermäßiges Trinken reagieren|8 Cocktails mixen|9 Snacks servieren
+5141|0 Haare schneiden, waschen und färben|5 Zöpfe und Verlängerungen einarbeiten|7 Arbeitsplatz und Werkzeug reinigen
+5142|0 Gesicht reinigen und pflegen|3 Hände und Füße pflegen|4 Gäste in Bädern betreuen
+5151|0 Reinigungsteam einstellen und anleiten|5 Betten machen und Bäder reinigen|7 Minibar und Gläser auffüllen
+5152|0 Hauspersonal anleiten|5 Betten machen und Bäder reinigen|7 Kochen und servieren|8 Küche reinigen und spülen
+5153|0 Reinigungs- und Wartungsfirmen beaufsichtigen|2 Heizung betreuen|3 Hausordnung durchsetzen
+5161|0 Horoskope erstellen
+5163|4 Verstorbene ankleiden und einbetten
+5164|0 Tiere füttern und baden|1 Tiere zur Behandlung bringen und festhalten|2 Tierärztliche Instrumente sterilisieren|6 Gewicht und Zustand der Tiere dokumentieren
+5165|4 Fahren in Notsituationen üben
+5211|0 Genehmigung für den Stand einholen|2 Waren bei Händlern beschaffen
+5221|0 Sortiment, Bestand und Preise festlegen|3 Preise festlegen und Waren auslegen
+5222|1 Personal im Verkauf anleiten|3 Bei Einstellung und Beurteilung mitwirken|5 Inventur machen und nachbestellen
+5230|0 Zahlungen annehmen und prüfen|4 Einnahmen abgleichen und zur Bank geben|6 Waren scannen und wiegen
+5243|0 Kunden zu Hause Angebote erklären|1 Waren vorführen
+5244|0 Waren am Telefon oder per E-Mail anbieten|2 Versand und Unterlagen veranlassen|4 Gespräche in der Datenbank festhalten
+5245|1 Reifendruck und Ölstand prüfen|3 Kleine Reparaturen am Fahrzeug machen|4 Waschanlage betreiben
+5246|4 Speisen portionieren und anrichten|5 Essen zum Mitnehmen verpacken|6 Theke und Buffet auffüllen
+5311|1 Kinder zur Schule und nach draußen begleiten|4 Verhalten lenken und Miteinander fördern|5 Grenzen setzen und auf Verhalten reagieren
+5312|0 Bei Spiel- und Lernangeboten mitwirken|1 Lern- und Spielbereiche vorbereiten
+5321|4 Schmerzen ohne Medikamente lindern
+5322|3 Familien beraten und seelisch unterstützen|4 Wäsche, Geschirr und Zimmer sauber halten|6 Mahlzeiten einkaufen und zubereiten|7 Eltern und Neugeborene unterstützen
+5329|2 Patienten umlagern und transportieren
+5411|1 Brände löschen
+5413|0 Gefangene durchsuchen und einschließen|6 Gefangene bei Fahrten begleiten
+5414|0 Rundgänge machen und Türen kontrollieren
+6111|2 Saatgut auswählen und säen|3 Pflanzen pflegen und bewässern|4 Unkraut und Schädlinge bekämpfen|6 Ernte sortieren, verpacken und lagern|7 Gebäude und Technik instand halten|8 Erzeugnisse lagern und verarbeiten
+6112|2 Saatgut und Setzlinge pflanzen|3 Bäume und Sträucher schneiden|4 Unkraut und Schädlinge bekämpfen|6 Ernte sortieren, verpacken und lagern|7 Gebäude und Technik instand halten|8 Erzeugnisse lagern und verarbeiten
+6113|1 Boden vorbereiten und bewässern|2 Bäume, Hecken und Rasen pflanzen|4 Wege, Mauern und Teiche anlegen|5 Pflanzen auf Krankheiten und Schädlinge prüfen|7 Ernten, sortieren und verpacken|8 Gewächshäuser und Technik instand halten|9 Erzeugnisse lagern und verarbeiten
+6121|1 Weiden pflegen und Futter bereitstellen|2 Tiere auf Krankheiten untersuchen|5 Tiere melken|6 Futter mischen und füttern|7 Tiere züchten und bei Geburten helfen|8 Ställe und Maschinen reinigen und warten|9 Tiere schlachten und verarbeiten|10 Milch und Erzeugnisse lagern und verarbeiten
+6122|1 Futter anbauen und einkaufen|2 Tiere auf Krankheiten untersuchen|4 Geflügel impfen|5 Eier einsammeln und verpacken|6 Küken sortieren und Brut betreuen|8 Geflügel schlachten|9 Erzeugnisse lagern und verarbeiten
+6123|3 Gebäude und Geräte instand halten|4 Erzeugnisse lagern und verarbeiten
+6129|1 Tiere aufziehen und füttern|2 Tiere auf Krankheiten untersuchen|4 Gebäude und Maschinen instand halten|6 Erzeugnisse lagern und verarbeiten
+6130|1 Saatgut, Dünger und Material einkaufen|3 Futter erzeugen oder kaufen|5 Tiere schlachten und verarbeiten|6 Gebäude und Maschinen instand halten|7 Erzeugnisse lagern und verarbeiten
+6210|0 Flächen aufforsten und Bäume pflanzen|1 Bäume zum Fällen auswählen und Holzmenge schätzen|3 Stämme am Fällort zuschneiden|6 Unkraut und Unterholz beseitigen|8 Samen sammeln und Bäume markieren
+6221|0 Fische und Muscheln züchten|2 Bestände auf Krankheiten untersuchen|3 Wasserqualität überwachen|4 Brut und Aufzucht steuern|8 Technik und Futter einkaufen
+6222|2 Fischerboote steuern|3 Netze auswerfen und einholen|4 Meerestiere am Ufer sammeln|5 Motor und Bordtechnik warten|8 Fang aus den Netzen nehmen und messen
+6223|1 Fangschiffe auf hoher See führen|2 Fanggebiete wählen und Kurs berechnen|3 Schiff und Ortungstechnik bedienen|6 Netze auswerfen und einholen
+7111|0 Baugrund vorbereiten|1 Wände und Tragwerke errichten
+7113|2 Stein zuschneiden und bearbeiten|6 Alte Gebäude und Denkmäler ausbessern
+7121|5 Gerüste und Leitern aufstellen
+7123|0 Innenwände und Decken verputzen|4 Fassaden verputzen
+7124|0 Dämmstoff zuschneiden
+7211|2 Formen glätten und ausbessern|3 Formteile mit dem Kran bewegen
+7212|3 Metallteile hartlöten|4 Metall mit Brenner oder Lichtbogen schneiden|5 Metallteile von Hand löten
+7213|1 Gegenstände aus Blech und Kupfer fertigen|3 Blechteile an Fahrzeugen einbauen
+7214|1 Stahl bohren, schneiden und formen
+7221|0 Metall im Schmiedefeuer formen|2 Fallhämmer bedienen
+7222|3 Metallteile einspannen und vermessen|4 CNC- und Werkzeugmaschinen einrichten|5 Vorrichtungen und Lehren bauen|7 Schlösser fertigen und einbauen|8 Gussmodelle aus Metall herstellen|10 Maße fertiger Teile prüfen
+7223|1 Dreh-, Fräs- und Bohrmaschinen bedienen
+7224|2 Sägeblätter schärfen und richten|3 Schleifscheiben abrichten
+7231|3 Defekte Fahrzeugteile ersetzen|5 Fahrzeugelektronik einbauen und warten|6 Ölwechsel und Inspektionen durchführen
+7232|0 Triebwerke prüfen und warten|1 Triebwerke und Teile austauschen|3 Hydraulik und Mechanik von Flugzeugen warten|6 Reparaturen prüfen und freigeben|8 Elektronik im Flugzeug einbauen und testen
+7233|0 Maschinen einbauen, warten und reparieren|4 Teile auf Verschleiß prüfen
+7234|4 Rahmen lackieren
+7311|0 Uhrwerke reparieren und einstellen|1 Gang von Uhren regulieren|5 Messgeräte und Waagen kalibrieren|6 Bauteile auf Mängel prüfen|7 Messgeräte zusammenbauen|10 Mikroskope und Teleskope reparieren|11 Fertige Geräte auf Vorgaben prüfen
+7312|0 Musikinstrumente bauen|1 Teile von Instrumenten reparieren|5 Orgeln stimmen und warten|7 Akkordeons stimmen|9 Schlaginstrumente stimmen|10 Orgeln und Klaviere aufbauen
+7313|2 Modelle für Schmuckstücke schneiden|3 Fassungen ändern|4 Alten Schmuck umarbeiten und reparieren|5 Ringe und Ketten anfertigen|7 Edelsteine schleifen und fassen|8 Schmuck gravieren
+7314|1 Formen aus Ton und Gips herstellen|3 Gefäße an der Drehscheibe formen|4 Drehscheibe nach Gefühl regeln|5 Maschinen für Geschirr bedienen|8 Schleifscheiben formen|9 Fertige Ware auf Fehler prüfen
+7315|0 Glas erhitzen und formen|1 Glasröhren blasen und biegen|2 Glas schleifen und polieren|3 Glas auf Fehler prüfen|6 Schnittlinien auf Glas anzeichnen|7 Computergesteuerte Glasschneider bedienen|9 Ofentemperatur regeln|10 Muster für Buntglas übertragen
+7316|0 Gegenstände frei Hand bemalen|4 Entwürfe auf Werkstücke übertragen|6 Dreidimensionale Schilder mit Software fräsen|7 Schriftzüge gestalten und zuschneiden|8 Schilder malen und drucken|10 Entwürfe prüfen und Umsetzung festlegen|11 Maße von Schrift und Muster berechnen|12 Muster und Schriften gravieren|13 Glas ätzen
+7317|1 Ornamente in Holz schnitzen|5 Korbmöbel flechten|6 Körbe flechten|7 Korbböden flechten|8 Korbstäbe einsetzen|9 Borsten auswählen und einsetzen
+7318|1 Spitze, Strick- und Stickwaren fertigen|3 Garn von Hand spinnen|4 Kettfäden einziehen|5 Stoffe und Teppiche von Hand weben|6 Teppiche knüpfen|7 Kleidung stricken|9 Netze knüpfen|12 Fasern reinigen und lockern|13 Fasern kämmen
+7321|0 Druckvorlagen fotografisch herstellen|4 Probedrucke anfertigen
+7322|0 Druckmaschinen einrichten und überwachen|1 Farben mischen und Zufuhr regeln|3 Druckerzeugnisse herstellen|4 Druckplatten und Zylinder vorbereiten
+7323|3 Papier maschinell schneiden|4 Beilagen maschinell einlegen
+7411|0 Leitungen und Anlagen einbauen und reparieren|2 Elektroinstallation planen|5 Montagepunkte ausmessen
+7412|0 Motoren und Generatoren einbauen und reparieren|5 Anlagen an das Stromnetz anschließen
+7413|1 Kabel in der Luft und Erde verbinden
+7421|2 Geräte zusammenbauen und einstellen|3 Elektronische Steuerungen einbauen|4 Arbeiten mit Technikern abstimmen|6 Elektronische Baugruppen reparieren
+7422|1 Computer-Hardware einbauen|4 Kabel für Daten und Telefon verlegen
+7511|2 Fleisch und Fisch zuschneiden|5 Räucheröfen bedienen|6 Fleisch und Fisch für den Verkauf zubereiten
+7512|0 Brot, Kuchen und Gebäck backen|2 Zutaten abwiegen und Teig kneten|7 Backen vom Formen bis zum Auskühlen steuern
+7513|2 Kulturen und Zutaten in die Milch geben|3 Milch dicklegen und Käse formen|5 Käselaibe lagern und wenden
+7521|3 Pumpen für Druck und Vakuum steuern|4 Bei der Wartung helfen|5 Anlagen reinigen und einstellen
+7522|2 Teile einpassen und verleimen
+7523|0 Holzbearbeitungsmaschinen programmieren und bedienen
+7531|0 Mäntel, Anzüge und Kleider nähen|5 Kostüme anfertigen und pflegen|6 Stoffe drapieren und Verzierungen nähen|7 Perücken nähen|9 Pelze anfertigen und umarbeiten|10 Alte Pelze aufarbeiten
+7532|0 Grundschnitte für alle Größen erstellen|4 Schablonen auflegen und ausmessen|5 Musterschnitt auf Stoff übertragen|6 Musterteile nähen und anprobieren|7 Stoff nach Schnittmuster zuschneiden|8 Teile für Kleidung zuschneiden|11 Schnitte für andere Produkte herstellen
+7533|1 Nähte auftrennen|4 Fadenknoten nach innen ziehen|6 Muster von Hand aufsticken|8 Leder zum Nähen befeuchten|9 Verzierungen annähen oder kleben|10 Schirmbezüge annähen|11 Segel, Planen und Markisen nähen
+7534|2 Bezugsstoffe ausmessen und zuschneiden|3 Federn und Polster einbauen|5 Risse nähen|6 Knöpfe und Borten anbringen|7 Polster in Fahrzeugen einbauen|9 Alte Möbel aufarbeiten|11 Kissen und Matratzen herstellen
+7535|2 Haare von Häuten entfernen|3 Häute einsalzen|5 Felle gerben und veredeln|6 Gerblösungen ansetzen|7 Häute gerben|8 Felle färben|9 Nasse Häute glätten|11 Felle spannen
+7536|0 Schuhe herstellen und reparieren|1 Orthopädische Schuhe anfertigen|2 Taschen und Gürtel reparieren|3 Gipsabdrücke von Füßen nehmen|4 Einlagen anfertigen|8 Lederteile zuschneiden und polstern|10 Schuhe auf Qualität prüfen|11 Verzierungen anbringen
+7541|0 Tauchgänge sichern und überwachen|1 Tauchausrüstung prüfen und warten|2 Tauchen|3 Unter Wasser an Brücken und Häfen bauen|4 Schiffe und Anlagen unter Wasser prüfen|7 Unter Wasser Sprenglöcher bohren|8 Bergungen durchführen
+7542|3 Art und Menge des Sprengstoffs bestimmen|4 Bohrlöcher laden|5 Zündladungen vorbereiten|6 Zündleitungen verbinden und prüfen|8 Blindgänger erkennen und beseitigen|9 Sprengbereich freigeben
+7543|0 Produkte auf Vorgaben prüfen|2 Fehlerhafte Produkte aussortieren|4 Probleme melden und Ursachen suchen|6 Produkte kennzeichnen
+7544|2 Mittel passend zu Wetter und Fläche ausbringen|6 Geräte reinigen und warten
+8111|0 Maschinen im Bergbau bedienen|2 Gestein und Kohle abtragen|5 Pumpen und Nebenanlagen bedienen|6 Maschinen warten und reinigen
+8112|0 Maschinen zum Brechen und Sägen bedienen|2 Materialfluss auf Förderbändern überwachen|3 Anlagen zum Waschen und Trennen bedienen|4 Erze mit Lösungsmitteln mischen|5 Metalle aus Erz trennen
+8113|1 Rohre und Bohrköpfe montieren|2 Bohrgestänge heben und senken|3 Bohrspülung vorbereiten|5 Bohranlage warten und reinigen|7 Bohrgut und Teile aus dem Loch holen
+8114|0 Maschinen zum Formen und Mischen bedienen|1 Anlagen für Zement und Kalk bedienen|3 Formen mit Beton füllen|6 Anlagen und Anzeigen überwachen|9 Bei Wartung und Reparatur helfen
+8121|0 Maschinen einrichten und einstellen|4 Rohstoffe abmessen und zuführen|5 Anlagen an- und abfahren
+8122|3 Maschinen zum Beschichten von Draht bedienen|4 Spritzanlagen für Metall bedienen|5 Anlagen für Rostschutz bedienen
+8131|3 Rohstoffe wiegen und einfüllen
+8132|3 Bilder prüfen und Einstellungen anpassen|5 Filme auf andere Medien übertragen|7 Entwicklungsautomaten bedienen
+8141|1 Walzmaschinen für Gummi bedienen
+8142|1 Spritzguss- und Formmaschinen bedienen|5 Kunststoff wiederverwerten
+8151|0 Reißmaschinen für Wollstoffe bedienen|3 Maschinen zum Reinigen von Fasern bedienen|4 Streckmaschinen bedienen|5 Maschinen zum Zwirnen bedienen|7 Vorspinnmaschinen bedienen|8 Schlichte für Garn anmischen|11 Walzen nacharbeiten
+8152|1 Garn in Maschinen einfädeln|3 Knüpfmaschinen bedienen|4 Stickautomaten bedienen|5 Rundstrickmaschinen überwachen|6 Strumpfmaschinen bedienen|7 Fersen und Spitzen anstricken|8 Sockenspitzen schließen|9 Häkelmaschinen bedienen
+8153|2 Mehrkopf-Nähautomaten überwachen|5 Lederteile zusammennähen|7 Nadeln wechseln und Maschinen warten
+8154|0 Maschinen zum Bleichen und Färben steuern|1 Maschinen zum Einlaufen von Stoff bedienen|2 Maschinen zum Kämmen von Pelzen bedienen|4 Maschinen zum Imprägnieren bedienen|5 Kleidungsstücke färben|6 Maschinen zum Glätten von Stoff bedienen|8 Maschinen für Pelze und Federn bedienen
+8155|3 Maschinen zum Ausdünnen von Leder bedienen|4 Maschinen zum Polieren von Leder bedienen|5 Wolle maschinell von Häuten trennen|7 Gerbmaschinen bedienen|8 Leder ölen und glänzen|10 Bottiche und Maschinen warten
+8157|0 Wäsche nach Farbe und Stoff sortieren|1 Wäsche auf Förderbänder legen|4 Waschmittel und Stärke zugeben|6 Wäsche entwirren und entnehmen
+8160|1 Backanlagen einrichten und bedienen|6 Tabak maschinell verarbeiten
+8171|0 Anlagen für Zellstoff bedienen|1 Papiermaschinen bedienen|6 Papier auf Falten und Löcher prüfen
+8181|1 Glas maschinell beschichten|2 Maschinen zum Pressen und Blasen bedienen|4 Ziehöfen für Flachglas bedienen|6 Maschinen zum Schleifen und Bohren bedienen|7 Keramikpressen einrichten und bedienen|9 Brennöfen für Keramik bedienen|10 Glasuren maschinell herstellen|11 Maschinen für Glasfasern bedienen
+8182|0 Dampfkessel und Pumpen bedienen und reinigen|4 Kesselwasser prüfen
+8322|0 Personen befördern|1 Post und Waren ausliefern|6 Fahrgästen mit Behinderung helfen
+8331|0 Busse fahren|3 Mit dem Gepäck helfen
+8332|5 Gewicht der Ladung schätzen und verteilen
+8341|3 Tiefe und Tempo der Geräte einstellen|5 Stämme maschinell heben und sortieren|6 Stämme maschinell entasten und stapeln
+8342|2 Planierraupen fahren|6 Beton und Asphalt maschinell verteilen
+8343|0 Kräne bedienen|5 Schwimmbagger bedienen
+8350|5 Ladegeschirr aufbauen und verstauen
+9111|0 Böden, Möbel und Fenster reinigen|5 Küche, Bad und Toilette reinigen
+9122|1 Innenräume saugen und Polster reinigen
+9129|2 Teppiche imprägnieren
+9211|0 Gräben ausheben und reinigen|3 Pflanzen gießen und jäten|4 Obst und Gemüse ernten
+9212|1 Material auf- und abladen|2 Tiere füttern und Ställe reinigen|4 Bei der Pflege der Tiere helfen|6 Eier einsammeln|9 Gebäude und Zäune ausbessern
+9213|1 Material auf- und abladen|2 Heu und Stroh stapeln|3 Pflanzen gießen und jäten|4 Obst ernten und Eier einsammeln|6 Tiere füttern und Ställe reinigen|10 Gebäude und Zäune ausbessern
+9214|0 Material und Geräte transportieren|1 Beete und Flächen vorbereiten|2 Beim Pflanzen von Blumen und Bäumen helfen|5 Stecklinge und Samen eintopfen
+9215|0 Pflanzlöcher graben|1 Stämme stapeln und verladen|2 Unterholz beseitigen und Bestände lichten
+9216|2 Netze und Leinen vorbereiten|4 Fang reinigen, sortieren und verpacken
+9311|5 Maschinen und Wege reinigen|6 Werkzeug und Material sortieren und stapeln
+9313|3 Sand, Erde und Kies verteilen
+9332|1 Be- und entladen, Fahrgästen helfen|5 Tiere vor Landmaschinen führen|6 Arbeitselefanten führen|8 Tiere pflegen und füttern
+9333|5 Fracht vor dem Verladen sortieren
+9334|3 Falsch einsortierte Ware zurückstellen|5 Ware für Kunden holen|7 Lieferungen auspacken und prüfen
+9411|0 Burger, Pizza und Getränke zubereiten|1 Zutaten waschen, schneiden und mischen|2 Grills und Fritteusen bedienen|8 Fertige Speisen prüfen
+9412|4 Geschirr spülen und einräumen
+9612|2 Wertstoffe in Behälter sortieren
+9621|1 Waren an Firmen und Haushalte liefern
+9623|4 Ableserouten abfahren|6 Zähler auf Schäden prüfen
+9629|3 Besuchern den Weg zeigen|4 Fahrzeuge zu Parkplätzen leiten|5 Parkplätze kontrollieren
+2230|2 Behandlungsverlauf bewerten und dokumentieren|4 Pflanzliche und andere Heilmittel zubereiten

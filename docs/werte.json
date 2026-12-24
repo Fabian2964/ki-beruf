@@ -1,0 +1,92 @@
+{
+  "pruefenBis": "2027-03-31",
+  "studien": [
+    {
+      "titel": "Bisher kein breiter Einbruch",
+      "text": "In stark KI-betroffenen Berufen lag die Vollzeitbeschäftigung 2025 rund 1 Prozent über dem Niveau von 2022, in den übrigen gut 3 Prozent darunter.",
+      "quelle": "iab-forum-2026"
+    },
+    {
+      "titel": "Bei Jüngeren ist das Bild unklarer",
+      "text": "Bei den 20- bis 29-Jährigen sank die Beschäftigung in stark betroffenen Berufen um 3,8 Prozent, in den übrigen um 2,6 Prozent. Der Zusammenhang ist statistisch nicht gesichert. Die schwache Konjunktur wirkt stärker.",
+      "quelle": "iab-forum-2026"
+    },
+    {
+      "titel": "Wer KI-nah arbeitet, ist nicht öfter arbeitslos",
+      "text": "Beschäftigte in KI-nahen Berufen waren bis 2023 ähnlich selten arbeitslos wie andere. Eine Entwarnung leitet die Studie daraus nicht ab.",
+      "quelle": "iw-2026"
+    },
+    {
+      "titel": "Technisch ersetzbar heißt nicht ersetzt",
+      "text": "Zählt man alle Computer und Maschinen mit, arbeiteten 2022 rund 38 Prozent der Beschäftigten in Berufen, in denen mehr als 70 Prozent der Tätigkeiten technisch ersetzbar wären. Ob das geschieht, hängt auch von Kosten, Recht und Ethik ab.",
+      "quelle": "iab-kb-2024"
+    }
+  ],
+  "quellen": {
+    "ilo-2025": {
+      "titel": "ILO Working Paper 140: Generative AI and Jobs, A Refined Global Index of Occupational Exposure (Gmyrek u. a.), CC BY 4.0",
+      "url": "https://webapps.ilo.org/static/english/intserv/working-papers/wp140/index.html",
+      "zweck": "Betroffenheit und Aufgaben je Beruf",
+      "rolle": "Hauptdaten",
+      "stand": "2025-05",
+      "abruf": "2026-12-23",
+      "rhythmus": "unregelmäßig, bisher 2023 und 2025",
+      "maxAlterMonate": 24
+    },
+    "ba-berufe": {
+      "titel": "Statistik der Bundesagentur für Arbeit: Beschäftigte nach Berufen (KldB 2010)",
+      "url": "https://statistik.arbeitsagentur.de/SiteGlobals/Forms/Suche/Einzelheftsuche_Formular.html?topic_f=beschaeftigung-sozbe-bo-heft",
+      "zweck": "Beschäftigte in Deutschland und den Ländern",
+      "rolle": "Hauptdaten",
+      "stand": "aus Daten",
+      "abruf": "aus Daten",
+      "rhythmus": "vierteljährlich, rund sechs Monate nach dem Stichtag",
+      "maxAlterMonate": 12
+    },
+    "ba-umsteiger": {
+      "titel": "Bundesagentur für Arbeit: Umsteigeschlüssel KldB 2010 (Fassung 2020) zu ISCO-08 und Verzeichnis der Berufsbenennungen",
+      "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Grundlagen/Klassifikationen/Klassifikation-der-Berufe/KldB2010-Fassung2020/Arbeitsmittel/Arbeitsmittel-Nav.html",
+      "zweck": "Zuordnung der Berufe",
+      "rolle": "Ergänzung",
+      "stand": "2021-08",
+      "abruf": "2026-12-24",
+      "rhythmus": "bei neuer Klassifikation"
+    },
+    "iab-forum-2026": {
+      "titel": "IAB-Forum: KI als Jobkiller für Berufseinsteiger? Entwarnung mit Vorbehalt (Arntz, Dinelli, Schlenker)",
+      "url": "https://iab-forum.de/ki-als-jobkiller-fuer-berufseinsteiger-entwarnung-mit-vorbehalt/",
+      "zweck": "Studie",
+      "rolle": "Ergänzung",
+      "stand": "2026-10",
+      "abruf": "2026-12-24",
+      "rhythmus": "einmalig"
+    },
+    "iw-2026": {
+      "titel": "IW-Kurzbericht 70/2026: KI-Nähe des Berufs, bisher kein Nachteil auf dem Arbeitsmarkt (Seele)",
+      "url": "https://www.iwkoeln.de/studien/stefanie-seele-ki-naehe-des-berufs-bisher-kein-nachteil-auf-dem-arbeitsmarkt.html",
+      "zweck": "Studie",
+      "rolle": "Ergänzung",
+      "stand": "2026-10",
+      "abruf": "2026-12-24",
+      "rhythmus": "einmalig"
+    },
+    "iab-kb-2024": {
+      "titel": "IAB-Kurzbericht 5/2024: Folgen des technologischen Wandels für den Arbeitsmarkt",
+      "url": "https://doku.iab.de/kurzber/2024/kb2024-05.pdf",
+      "zweck": "Studie zu allen Technologien, Technikstand 2022",
+      "rolle": "Ergänzung",
+      "stand": "2022",
+      "abruf": "2026-12-23",
+      "rhythmus": "etwa alle drei Jahre"
+    },
+    "bkg": {
+      "titel": "© GeoBasis-DE / BKG: Verwaltungsgebiete 1:2.500.000, dl-de/by-2-0, vereinfacht",
+      "url": "https://gdz.bkg.bund.de/",
+      "zweck": "Landkarte",
+      "rolle": "Ergänzung",
+      "stand": "2023-12",
+      "abruf": "2026-12-24",
+      "rhythmus": "jährlich"
+    }
+  }
+}

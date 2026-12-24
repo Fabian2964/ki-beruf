@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Beruf eingeben und sehen: welche Aufgaben KI heute übernehmen kann, was bei Ihnen bleibt und wie sich die Beschäftigung entwickelt.">
+<title>KI-Job-Check: Wie stark verändert KI meinen Beruf?</title>
+<link rel="icon" href="symbol.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Wie stark verändert KI meinen Beruf?</h1>
+  <p>Sehen Sie, welche Ihrer Aufgaben KI heute übernehmen kann und was bei Ihnen bleibt. Ohne Anmeldung, nichts verlässt Ihr Gerät.</p>
+</header>
+<p id="warnung" class="karte warnung" role="status" hidden></p>
+<form id="form" autocomplete="off" novalidate>
+  <div class="suche">
+    <label for="beruf">Ihr Beruf</label>
+    <input id="beruf" type="text" role="combobox" aria-expanded="false" aria-controls="treffer" aria-autocomplete="list" aria-describedby="suche-status" enterkeyhint="search" spellcheck="false" placeholder="z. B. Erzieherin oder Controller">
+    <ul id="treffer" role="listbox" aria-label="Vorschläge" hidden></ul>
+    <p id="suche-status" class="hinweis" role="status"></p>
+  </div>
+  <div id="beispiele" class="beispiele" role="group" aria-label="Beispiele"></div>
+</form>
+
+<div id="ergebnis" hidden>
+<section class="karte haupt" aria-labelledby="titel">
+  <h2 id="titel" tabindex="-1"></h2>
+  <p id="gruppe" class="hinweis"></p>
+  <div aria-live="polite">
+    <p class="gross" id="zahl"></p>
+    <p id="erklaerung"></p>
+  </div>
+  <ol id="stufen" class="stufen"></ol>
+  <p id="urteil" class="urteil"></p>
+  <p id="rang" class="leise"></p>
+  <p>Das heißt nicht, dass der Beruf verschwindet. Meist ändern sich einzelne Aufgaben.</p>
+</section>
+
+<div class="spalten">
+<div>
+<section class="karte" aria-labelledby="aufgaben-titel">
+  <h2 id="aufgaben-titel">Welche Aufgaben haben Sie?</h2>
+  <p class="hinweis">Entfernen Sie Haken bei Aufgaben, die Sie nicht haben. Das Ergebnis oben passt sich an.</p>
+  <div id="aufgaben"></div>
+  <p><button type="button" id="alle" class="knopf" hidden>Alle Aufgaben wieder auswählen</button></p>
+  <p id="wahl" class="wahl" hidden><label for="vergleichsberuf">Passt nicht? Andere Beschreibung wählen</label><select id="vergleichsberuf"></select></p>
+  <p id="grundlage" class="hinweis"></p>
+</section>
+<section class="karte" aria-labelledby="tipps-titel">
+  <h2 id="tipps-titel">Was Sie jetzt tun können</h2>
+  <ol id="tipps" class="tipps"></ol>
+</section>
+</div>
+<div>
+<section class="karte" aria-labelledby="trend-titel">
+  <h2 id="trend-titel">So entwickelt sich die Beschäftigung</h2>
+  <p id="trend-satz"></p>
+  <figure id="trend" class="trend"></figure>
+  <details class="klein"><summary>Zahlen als Tabelle</summary><div id="trend-tabelle" class="rollen" tabindex="0" role="region" aria-label="Beschäftigte nach Jahr"></div></details>
+  <p id="trend-hinweis" class="hinweis"></p>
+</section>
+<section class="karte" id="alternativen" aria-labelledby="alternativen-titel">
+  <h2 id="alternativen-titel">Verwandte Berufe, weniger betroffen</h2>
+  <ul id="alternativliste" class="berufsliste"></ul>
+  <p id="alternativen-hinweis" class="hinweis"></p>
+</section>
+</div>
+</div>
+</div>
+
+<div class="spalten">
+<div>
+<section class="karte" aria-labelledby="land-titel">
+  <h2 id="land-titel">Wie sieht es in Ihrem Land aus?</h2>
+  <fieldset id="kartenwahl" hidden>
+    <legend class="nurvorlesen">Was die Karte zeigt</legend>
+    <div class="segment">
+      <label><input type="radio" name="kartenart" value="beruf" checked><span>Mein Beruf</span></label>
+      <label><input type="radio" name="kartenart" value="stark"><span>KI-Betroffenheit</span></label>
+    </div>
+  </fieldset>
+  <p id="karten-erklaerung" class="hinweis"></p>
+  <svg id="landkarte" aria-hidden="true"></svg>
+  <ul id="legende" class="legende" aria-label="Legende"></ul>
+  <p class="wahl"><label for="land">Bundesland</label><select id="land"></select></p>
+  <p id="landsatz" aria-live="polite"></p>
+</section>
+<section class="karte" aria-labelledby="deutschland-titel">
+  <h2 id="deutschland-titel">Deutschland im Überblick</h2>
+  <p id="deutschland-satz"></p>
+  <ul id="verteilung" class="balken"></ul>
+  <p id="deutschland-trend"></p>
+</section>
+</div>
+<div>
+<section class="karte" aria-labelledby="studien-titel">
+  <h2 id="studien-titel">Was Studien sagen</h2>
+  <ul id="studien" class="studien"></ul>
+</section>
+</div>
+</div>
+
+<details class="methodik">
+  <summary>So rechnen wir, Quellen und Grenzen</summary>
+  <h2>Was gemessen wird</h2>
+  <p>Grundlage ist der KI-Index der Internationalen Arbeitsorganisation (ILO). Fachleute und Sprachmodelle haben darin für rund 3.200 Aufgaben aus 427 Berufen auf einer Skala von 0 bis 1 eingeschätzt, wie weit generative KI sie automatisieren könnte.</p>
+  <ul>
+    <li><strong>KI kann viel übernehmen:</strong> Wert ab 0,5.</li>
+    <li><strong>KI kann unterstützen:</strong> Wert von 0,25 bis unter 0,5.</li>
+    <li><strong>Bleibt vor allem beim Menschen:</strong> Wert unter 0,25.</li>
+  </ul>
+  <p>Die fünf Stufen folgen den Klassen der ILO, die neben dem Durchschnitt auch die Unterschiede zwischen den Aufgaben berücksichtigen: „kaum“ heißt dort Not Exposed, „wenig“ Minimal Exposure, „teilweise“ Gradient 1 und 2, „stark“ Gradient 3 und „sehr stark“ Gradient 4. Ihre Auswahl der Aufgaben ändert die Zahl oben, nicht die Stufe.</p>
+  <h2>So kommen Beruf und Index zusammen</h2>
+  <p>Ihre Berufsbezeichnung ordnen wir mit dem amtlichen Verzeichnis der Bundesagentur für Arbeit einer von rund 1.300 Berufsgattungen zu. Der amtliche Umsteigeschlüssel führt von dort zum internationalen Beruf der ILO. Wo er mehrere nennt, nehmen wir den Schwerpunkt. Sie können die Beschreibung wechseln.</p>
+  <h2>Beschäftigung</h2>
+  <p>Gezählt werden sozialversicherungspflichtig Beschäftigte. Beamte, Selbstständige und Minijobs fehlen, das betrifft etwa Lehrkräfte und Polizei stark. Wir vergleichen immer den gleichen Monat, beginnend vor dem Start von ChatGPT im November 2022. Die Zahlen gelten für die Berufsuntergruppe mit allen Anforderungsniveaus, weil sich die Einstufung einzelner Stellen seit 2021 verschiebt. Eine Veränderung zeigt nicht, dass KI die Ursache ist.</p>
+  <h2>Verwandte Berufe</h2>
+  <p>Wir zeigen Berufe aus derselben Berufshauptgruppe, die mindestens eine Stufe weniger betroffen sind, auf gleichem oder nächsthöherem Anforderungsniveau und mit mindestens 5.000 Beschäftigten. Ob ein Wechsel für Sie passt, hängt von Ihrer Ausbildung ab.</p>
+  <h2>Grenzen</h2>
+  <ul>
+    <li>Der Index beschreibt technische Möglichkeiten, nicht den tatsächlichen Einsatz im Betrieb. Er sagt keinen Stellenabbau voraus.</li>
+    <li>Er gilt weltweit und stammt vom Mai 2025. Neuere KI kann mehr, Regeln und Kosten in Deutschland können den Einsatz bremsen.</li>
+    <li>Jede Aufgabe zählt gleich viel. Wie viel Zeit sie bei Ihnen braucht, wissen wir nicht.</li>
+    <li>Roboter und andere Maschinen sind nicht erfasst. Dafür ist der <a href="https://job-futuromat.iab.de/">Job-Futuromat des IAB</a> die bessere Quelle.</li>
+    <li>Zahlen zu Berufen in einzelnen Kreisen veröffentlicht die Bundesagentur nicht frei. Deshalb zeigt die Karte Länder.</li>
+  </ul>
+  <h2>Quellen</h2>
+  <ul id="quellen"></ul>
+  <p>Die deutschen Kurzfassungen der Aufgaben sind eine Übersetzung und Bearbeitung eines urheberrechtlich geschützten Werks der ILO. Die ILO hat sie nicht erstellt, geprüft oder gebilligt und ist für Inhalt und Richtigkeit nicht verantwortlich. Die Übersetzung entstand mit KI-Unterstützung.</p>
+</details>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
